@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Freebies · AI 免费福利看板</title>
+<style>
+  :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --text:#e6edf3; --muted:#8b949e; --ok:#3fb950; --warn:#d29922; --bad:#f85149; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif; }
+  header { padding:28px 20px 12px; max-width:1120px; margin:0 auto; }
+  h1 { margin:0 0 6px; font-size:24px; }
+  header p { margin:0; color:var(--muted); font-size:14px; }
+  .bar { max-width:1120px; margin:0 auto; padding:12px 20px; display:flex; gap:12px; flex-wrap:wrap; align-items:center; }
+  select, input { background:var(--card); color:var(--text); border:1px solid var(--line); border-radius:6px; padding:7px 10px; font-size:14px; }
+  .count { margin-left:auto; color:var(--muted); font-size:13px; }
+  main { max-width:1120px; margin:0 auto; padding:8px 20px 60px; display:grid; gap:12px; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  .card h2 { margin:0 0 8px; font-size:16px; line-height:1.4; }
+  .meta { display:flex; gap:8px; flex-wrap:wrap; font-size:12px; color:var(--muted); margin-bottom:8px; }
+  .tag { border:1px solid var(--line); border-radius:999px; padding:1px 8px; }
+  .s-可领 { color:var(--ok); border-color:var(--ok); }
+  .s-即将过期 { color:var(--warn); border-color:var(--warn); }
+  .s-已过期, .s-已结束 { color:var(--bad); border-color:var(--bad); }
+  .value { font-size:14px; margin:0 0 8px; }
+  .foot { display:flex; justify-content:space-between; gap:8px; font-size:12px; color:var(--muted); }
+  a { color:#58a6ff; text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .empty { color:var(--muted); text-align:center; padding:40px 0; grid-column:1/-1; }
+</style>
+</head>
+<body>
+<header>
+  <h1>AI Freebies · AI 免费福利看板</h1>
+  <p>免费 Token、会员、云服务器、GPU 额度、内测资格。每条都带官方来源与校验时间，数据由 CI 定时刷新。</p>
+</header>
+<div class="bar">
+  <select id="category">
+    <option value="">全部分类</option>
+    <option>Token</option><option>会员</option><option>云服务器</option><option>GPU</option><option>其他</option>
+  </select>
+  <select id="status">
+    <option value="">全部状态</option>
+    <option>可领</option><option>即将过期</option><option>待验证</option><option>已过期</option><option>已结束</option>
+  </select>
+  <select id="sort">
+    <option value="default">按状态排序</option>
+    <option value="deadline">按截止时间</option>
+    <option value="difficulty">按领取难度</option>
+  </select>
+  <span class="count" id="count"></span>
+</div>
+<main id="list"></main>
+<script>
+const STATUS_ORDER = {"可领":0,"即将过期":1,"待验证":2,"已过期":3,"已结束":4};
+const DIFF = {1:"★",2:"★★",3:"★★★"};
+let all = [];
+
+function render() {
+  const cat = document.getElementById('category').value;
+  const st = document.getElementById('status').value;
+  const sortBy = document.getElementById('sort').value;
+  let items = all.filter(i => (!cat || i.category === cat) && (!st || i.status === st));
+  items.sort((a, b) => {
+    if (sortBy === 'deadline') return (a.deadline || '9999').localeCompare(b.deadline || '9999');
+    if (sortBy === 'difficulty') return a.difficulty - b.difficulty;
+    return (STATUS_ORDER[a.status] ?? 9) - (STATUS_ORDER[b.status] ?? 9) || (a.deadline || '9999').localeCompare(b.deadline || '9999');
+  });
+  const list = document.getElementById('list');
+  document.getElementById('count').textContent = items.length + ' / ' + all.length + ' 条';
+  if (!items.length) { list.innerHTML = '<div class="empty">没有匹配的记录</div>'; return; }
+  list.innerHTML = items.map(i => {
+    const verified = i.last_verified_at ? i.last_verified_at.slice(0, 10) : '未校验';
+    return `<article class="card">
+      <h2>${esc(i.name)}</h2>
+      <div class="meta">
+        <span class="tag">${esc(i.category)}</span>
+        <span class="tag s-${esc(i.status)}">${esc(i.status)}</span>
+        <span class="tag">${DIFF[i.difficulty] || ''}</span>
+        <span>截止 ${esc(i.deadline || '长期')}</span>
+      </div>
+      <p class="value">${esc(i.value)}</p>
+      <div class="foot">
+        <a href="${esc(i.source_url)}" target="_blank" rel="noopener">官方来源</a>
+        <span>校验 ${esc(verified)}</span>
+      </div>
+    </article>`;
+  }).join('');
+}
+
+function esc(s) {
+  return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+fetch('data.json').then(r => r.json()).then(d => { all = d.items || []; render(); })
+  .catch(() => { document.getElementById('list').innerHTML = '<div class="empty">data.json 未生成，请先运行 python scripts/render.py</div>'; });
+
+['category','status','sort'].forEach(id => document.getElementById(id).addEventListener('change', render));
+</script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+{
+  "updated_at": "2026-12-25T14:33:41+08:00",
+  "items": [
+    {
+      "id": "google-ai-studio-free-tier",
+      "name": "Google AI Studio / Gemini API 免费层",
+      "category": "Token",
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "value": "免费层按模型提供每日请求额度，无需绑卡",
+      "deadline": null,
+      "difficulty": 1,
+      "status": "可领",
+      "note": "需 Google 账号；部分地区需要网络条件",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T14:33:41+08:00"
+    },
+    {
+      "id": "cloudflare-workers-free-plan",
+      "name": "Cloudflare Workers 免费套餐",
+      "category": "云服务器",
+      "source_url": "https://developers.cloudflare.com/workers/platform/pricing/",
+      "value": "每日免费请求额度，含 KV、D1、R2 免费容量",
+      "deadline": null,
+      "difficulty": 1,
+      "status": "可领",
+      "note": "适合跑轻量 API 与定时任务",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T14:33:41+08:00"
+    },
+    {
+      "id": "google-colab-free-gpu",
+      "name": "Google Colab 免费 GPU 时长",
+      "category": "GPU",
+      "source_url": "https://colab.research.google.com/",
+      "value": "免费 T4 等 GPU 时长，按账号动态配额",
+      "deadline": null,
+      "difficulty": 1,
+      "status": "可领",
+      "note": "长时间空闲会被断开，额度非固定",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T14:33:41+08:00"
+    },
+    {
+      "id": "improving-gpt-5-6-sol-in-chatgpt-and-expanding-acc",
+      "name": "Improving GPT‑5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users",
+      "category": "Token",
+      "source_url": "https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt",
+      "value": "待核实",
+      "deadline": null,
+      "difficulty": 2,
+      "status": "可领",
+      "note": "自动抓取自 OpenAI News，需人工确认是否为真实可领福利",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T14:33:41+08:00"
+    },
+    {
+      "id": "introducing-together-storage-accelerator-fast-free",
+      "name": "Introducing Together Storage Accelerator: fast, free data caching for your GPU cluster",
+      "category": "Token",
+      "source_url": "https://www.together.ai/blog/introducing-together-storage-accelerator",
+      "value": "待核实",
+      "deadline": null,
+      "difficulty": 2,
+      "status": "可领",
+      "note": "自动抓取自 Together AI Blog，需人工确认是否为真实可领福利",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T14:33:41+08:00"
+    },
+    {
+      "id": "raven-1-now-available-on-ai-gateway-for-free",
+      "name": "raven-1 now available on AI Gateway for free",
+      "category": "云服务器",
+      "source_url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
+      "value": "待核实",
+      "deadline": null,
+      "difficulty": 2,
+      "status": "可领",
+      "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T14:33:41+08:00"
+    },
+    {
+      "id": "quiverai-arrow-2-5-and-arrow-2-5-telos-now-availab",
+      "name": "QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free",
+      "category": "云服务器",
+      "source_url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
+      "value": "待核实",
+      "deadline": null,
+      "difficulty": 2,
+      "status": "可领",
+      "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T14:33:41+08:00"
+    },
+    {
+      "id": "muse-ember-1-1-now-available-on-ai-gateway-for-fre",
+      "name": "Muse Ember 1.1 now available on AI Gateway for free",
+      "category": "云服务器",
+      "source_url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+      "value": "待核实",
+      "deadline": null,
+      "difficulty": 2,
+      "status": "可领",
+      "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T14:33:41+08:00"
+    },
+    {
+      "id": "tinsel-alpha-is-now-available-in-stealth-for-free-",
+      "name": "Tinsel Alpha is now available in stealth for free on AI Gateway",
+      "category": "云服务器",
+      "source_url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+      "value": "待核实",
+      "deadline": null,
+      "difficulty": 2,
+      "status": "可领",
+      "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T14:33:41+08:00"
+    }
+  ]
+}

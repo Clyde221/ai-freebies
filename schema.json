@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AI Freebies 数据文件",
+  "type": "object",
+  "required": ["updated_at", "items"],
+  "properties": {
+    "updated_at": { "type": ["string", "null"], "description": "本文件最后一次由脚本写入的时间（ISO 8601）" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "category", "source_url", "value", "difficulty", "status"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{2,60}$", "description": "唯一 slug，重复即为同一条福利" },
+          "name": { "type": "string", "minLength": 2, "description": "福利名称" },
+          "category": { "enum": ["Token", "会员", "云服务器", "GPU", "其他"], "description": "分类" },
+          "source_url": { "type": "string", "format": "uri", "description": "官方来源链接，领不到时用户能自行核对" },
+          "value": { "type": "string", "description": "额度 / 时长，例如 100 万 Token/月、12 个月" },
+          "deadline": { "type": ["string", "null"], "format": "date", "description": "截止日期，长期有效填 null" },
+          "difficulty": { "type": "integer", "minimum": 1, "maximum": 3, "description": "领取难度：1 容易 / 2 需注册或认证 / 3 需信用卡或审核" },
+          "status": { "enum": ["可领", "即将过期", "已过期", "已结束", "待验证"], "description": "状态由脚本维护，人工提交时填 待验证" },
+          "note": { "type": "string", "description": "备注提醒，例如需海外网络、需企业认证" },
+          "added_at": { "type": "string", "format": "date", "description": "入库日期" },
+          "last_verified_at": { "type": ["string", "null"], "format": "date-time", "description": "最后一次自动校验来源链接的时间，null 表示从未校验" }
+        }
+      }
+    }
+  }
+}

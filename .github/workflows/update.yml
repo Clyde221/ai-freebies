@@ -1,0 +1,41 @@
+name: update
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 校验来源与状态
+        run: python scripts/verify.py
+      - name: 抓取候选线索
+        run: python scripts/fetch.py
+      - name: 渲染看板与数据
+        run: python scripts/render.py
+      - name: 到期提醒推送（飞书）
+        env:
+          FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+          FEISHU_SECRET: ${{ secrets.FEISHU_SECRET }}
+          NOTIFY_WINDOW_DAYS: "7"
+        run: python scripts/notify.py
+      - name: 提交变更
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A data docs README.md
+          if git diff --cached --quiet; then
+            echo "无变更"
+          else
+            git commit -m "chore: 自动刷新福利状态 $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi

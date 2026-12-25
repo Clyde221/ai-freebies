@@ -1,0 +1,49 @@
+name: 新增福利线索
+description: 提交一条 AI 免费福利（Token / 会员 / 云服务器 / GPU / 内测资格）
+title: "[福利] "
+labels: ["new-benefit"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请只填**官方页面**链接。提交后代打标签 `new-benefit` 即会自动入库，状态为「待验证」，由定时任务复核。
+        不接受代注册、代领、批量注册、刷量、绕过风控类内容。
+  - type: input
+    id: name
+    attributes:
+      label: 名称
+      placeholder: 名称: 某某平台免费 API 额度
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类
+      options: [Token, 会员, 云服务器, GPU, 其他]
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 来源链接
+      description: 官方活动页或文档页，不接受二手转载
+      placeholder: 来源链接: https://
+    validations:
+      required: true
+  - type: input
+    id: value
+    attributes:
+      label: 额度 / 时长
+      placeholder: 额度: 100 万 Token/月
+  - type: input
+    id: deadline
+    attributes:
+      label: 截止日期
+      description: 长期有效可留空，格式 YYYY-MM-DD
+      placeholder: 截止: 2027-01-31
+  - type: textarea
+    id: note
+    attributes:
+      label: 备注
+      description: 是否需要信用卡、海外网络、企业认证等
+      placeholder: 备注: 需海外网络，无需绑卡

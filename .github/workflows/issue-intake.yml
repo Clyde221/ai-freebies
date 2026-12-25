@@ -1,0 +1,41 @@
+name: issue-intake
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  intake:
+    if: github.event.label.name == 'new-benefit'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 解析 Issue 并入库
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: python scripts/intake.py
+      - name: 渲染看板
+        run: python scripts/render.py
+      - name: 提交变更
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/benefits.json docs/data.json README.md
+          if git diff --cached --quiet; then
+            echo "无变更"
+          else
+            git commit -m "feat: 收录 Issue #${{ github.event.issue.number }} 提交的福利线索"
+            git push
+          fi
+      - name: 回评
+        uses: peter-evans/create-or-update-comment@v4
+        with:
+          issue-number: ${{ github.event.issue.number }}
+          body: 已自动入库，状态为「待验证」，下次校验运行后会刷新为实际状态。

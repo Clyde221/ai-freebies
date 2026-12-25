@@ -55,6 +55,7 @@
 | 智谱 GLM Coding Plan 体验卡 | 会员 | 未订阅用户免费领 7 天体验卡，含 2,000 体验积分 | 长期 | ★★ | 可领 | [链接](https://bigmodel.cn/activity/trial-card/M6Z9WYFYMJ) | 2026-12-25 |
 | 秒悟 Meoo 新用户积分 | 其他 | 个人版新用户 5,000 积分 | 长期 | ★★ | 可领 | [链接](https://www.aliyun.com/benefit/scene/meoo) | 2026-12-25 |
 | 讯飞 AStudio 新用户积分 | 其他 | 下载登录客户端领 1,000 积分，3 个月有效 | 长期 | ★ | 可领 | [链接](https://agent.xfyun.cn/studio-guide/pricing) | 2026-12-25 |
+| 面壁 MiniCPM 限免模型 | Token | MiniCPM-V-4.7 两款与 MiniCPM-OCR 两款限时免费 | 长期 | ★ | 可领 | [链接](https://platform.modelbest.ai/console/docs/models) | 2026-12-25 |
 | 顺德区算力体验券 | GPU | 个人 5000 万词元，一人公司/小微 1 亿，规上企业 4 亿 | 长期 | ★★★ | 可领 | [链接](https://sjysst.shunde.gov.cn/page/modelService/index.html) | 2026-12-25 |
 | WorkBuddy 国际版 Kimi K3.2 Flash 限免 | 会员 | 零积分使用（官方口径 Three days. Zero cost.） | 2026-12-26 | ★ | 即将过期 | [链接](https://x.com/WorkBuddy_AI/status/2135767755278410003) | 2026-12-25 |
 | SCNet 新客免费 Token | Token | 新用户注册领 1000 万 Token | 2026-12-31 | ★★ | 即将过期 | [链接](https://www.scnet.cn/home/subject/maas/index.html) | 2026-12-25 |
@@ -64,7 +65,6 @@
 | 微信小程序成长计划二期 | Token | 10 亿 Token + 10 万张 AI 生图，资源包 6 个月有效 | 2026-12-31 | ★★★ | 即将过期 | [链接](https://docs.cloudbase.net/en/ai/ai-inspire-plan) | 2026-12-25 |
 | 腾讯 TokenHub 新人体验包 | Token | 各语言与多模态理解模型各 100 万 Token，有效期 1 年 | 2026-12-31 | ★★ | 即将过期 | [链接](https://cloud.tencent.com/document/product/1823/130053) | 2026-12-25 |
 | 腾讯混元生 3D 新人积分 | 其他 | Hy3D 每模型 500 积分，其余每模型 100 积分，领后 1 年有效 | 2026-12-31 | ★★ | 即将过期 | [链接](https://cloud.tencent.com/document/product/1823/130053) | 2026-12-25 |
-| 面壁 MiniCPM 限免模型 | Token | MiniCPM-V-4.7 两款与 MiniCPM-OCR 两款限时免费 | 长期 | ★ | 待验证 | [链接](https://platform.modelbest.ai/console/docs/models) | 未校验 |
 
 > 最近更新：2026-12-25　｜　共 51 条
 

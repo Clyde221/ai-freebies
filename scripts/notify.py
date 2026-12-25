@@ -9,9 +9,11 @@
     python scripts/notify.py --dry-run  # 只打印卡片 JSON，不发请求
 
 环境变量：
-    FEISHU_WEBHOOK        机器人 Webhook 地址（必填，未配置则跳过推送）
+    FEISHU_WEBHOOK        机器人 Webhook 地址
     FEISHU_SECRET         开启「签名校验」时填写（可选）
     NOTIFY_WINDOW_DAYS    提前提醒天数，默认 7
+    GITHUB_ACTIONS        GitHub 会注入为 true；此时缺少 FEISHU_WEBHOOK 会直接失败并提示配置方法，
+                          避免出现"步骤通过但实际没推送"的误判。本地运行时仅跳过推送。
 
 去重：data/notified.json 中 __daily__ 记录日报推送日期，其余键记录单条福利的推送日期。
 """
@@ -220,6 +222,13 @@ def main():
     state = load_state()
     webhook = os.environ.get("FEISHU_WEBHOOK", "").strip()
     secret = os.environ.get("FEISHU_SECRET", "").strip()
+
+    # CI 环境下缺少 webhook 直接失败，避免"推送步骤通过但没有推送"的误判
+    if not webhook and not dry_run and os.environ.get("GITHUB_ACTIONS", "").lower() == "true":
+        sys.exit(
+            "FEISHU_WEBHOOK 未配置：请在仓库 Settings → Secrets and variables → Actions 中添加 "
+            "Repository secret（名称 FEISHU_WEBHOOK，值为群机器人 Webhook 地址），然后重新运行。"
+        )
 
     def dispatch(card, label, mark_ids=()):
         if dry_run:

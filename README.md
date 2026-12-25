@@ -66,7 +66,7 @@ python scripts/notify.py   # 把 7 天内到期的福利推送到飞书群
 python scripts/notify.py --dry-run
 ```
 
-可选参数：`NOTIFY_WINDOW_DAYS` 调整到期窗口（默认 7 天）。没有配置 `FEISHU_WEBHOOK` 时脚本会跳过推送，不会让流水线失败。
+可选参数：`NOTIFY_WINDOW_DAYS` 调整到期窗口（默认 7 天）。本地运行时未配置 `FEISHU_WEBHOOK` 会跳过推送；**在 GitHub Actions 中未配置会直接让该步骤失败并提示配置方法**，避免出现「步骤通过但实际没推送」的误判。
 
 ## 数据字段
 

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:00:08+08:00",
+  "updated_at": "2026-12-25T09:01:51+00:00",
   "items": [
     {
       "id": "google-ai-studio-free-tier",
@@ -12,7 +12,7 @@
       "status": "可领",
       "note": "需 Google 账号；部分地区需要网络条件",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "cloudflare-workers-free-plan",
@@ -25,7 +25,7 @@
       "status": "可领",
       "note": "适合跑轻量 API 与定时任务",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "google-colab-free-gpu",
@@ -38,7 +38,7 @@
       "status": "可领",
       "note": "长时间空闲会被断开，额度非固定",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "improving-gpt-5-6-sol-in-chatgpt-and-expanding-acc",
@@ -51,7 +51,7 @@
       "status": "可领",
       "note": "自动抓取自 OpenAI News，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "introducing-together-storage-accelerator-fast-free",
@@ -64,7 +64,7 @@
       "status": "可领",
       "note": "自动抓取自 Together AI Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "raven-1-now-available-on-ai-gateway-for-free",
@@ -77,7 +77,7 @@
       "status": "可领",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "quiverai-arrow-2-5-and-arrow-2-5-telos-now-availab",
@@ -90,7 +90,7 @@
       "status": "可领",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "muse-ember-1-1-now-available-on-ai-gateway-for-fre",
@@ -103,7 +103,7 @@
       "status": "可领",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "tinsel-alpha-is-now-available-in-stealth-for-free-",
@@ -116,7 +116,7 @@
       "status": "可领",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "qiniu-conatus-100m-daily",
@@ -129,7 +129,7 @@
       "status": "即将过期",
       "note": "需实名认证，额度按日发放，当日不用不累计",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "scnet-new-user-10m-tokens",
@@ -142,7 +142,7 @@
       "status": "即将过期",
       "note": "限新用户注册；0.1 元包另计",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "tencent-tokenhub-new-user-pack",
@@ -155,7 +155,7 @@
       "status": "即将过期",
       "note": "需腾讯云实名；每个模型限领一次",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "tencent-hunyuan-3d-new-user-points",
@@ -168,7 +168,7 @@
       "status": "即将过期",
       "note": "限 TokenHub 内 Hy3D 模型，每主账号每模型一次",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "wechat-miniapp-ai-inspire-2",
@@ -181,7 +181,7 @@
       "status": "即将过期",
       "note": "需小程序/小游戏账号，一账号限一次；额度限小程序内调用，不是通用 API Key",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "huawei-codearts-new-user-points",
@@ -194,7 +194,7 @@
       "status": "即将过期",
       "note": "仅限码道产品内使用",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "scaledown-december-free-models",
@@ -207,7 +207,7 @@
       "status": "即将过期",
       "note": "官网未明确是否限量，以文档说明为准；免绑卡",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "workbuddy-intl-hy41-flash-free",
@@ -220,7 +220,7 @@
       "status": "可领",
       "note": "仅国际版账号/客户端，客户端内使用，不发放 API Key",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "lightchain-builder-credits",
@@ -233,7 +233,7 @@
       "status": "可领",
       "note": "需提交开源项目作品；项目预算用完即止，日期可能调整",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "adc-capcut-ai-credits",
@@ -246,7 +246,7 @@
       "status": "可领",
       "note": "须用 CapCut AI 制作参赛作品，credits 数量官方未公布",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "aliyun-student-300-cny-credit",
@@ -259,7 +259,7 @@
       "status": "可领",
       "note": "限中国高校在读学生并完成学生认证；部分商品不可抵扣",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     },
     {
       "id": "claude-smb-workshop-denver",
@@ -272,7 +272,7 @@
       "status": "可领",
       "note": "线下活动，面向 5–500 人企业主/高管，需申请审核，席位有限",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:00:08+08:00"
+      "last_verified_at": "2026-12-25T09:01:51+00:00"
     }
   ]
 }

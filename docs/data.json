@@ -11,7 +11,7 @@
       "status": "可领",
       "note": "适合跑轻量 API 与定时任务",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T08:38:16+00:00"
+      "last_verified_at": "2026-12-25T08:50:43+00:00"
     },
     {
       "id": "google-ai-studio-free-tier",
@@ -24,7 +24,7 @@
       "status": "可领",
       "note": "需 Google 账号；部分地区需要网络条件",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T08:38:16+00:00"
+      "last_verified_at": "2026-12-25T08:50:43+00:00"
     },
     {
       "id": "google-colab-free-gpu",
@@ -37,7 +37,7 @@
       "status": "可领",
       "note": "长时间空闲会被断开，额度非固定",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T08:38:16+00:00"
+      "last_verified_at": "2026-12-25T08:50:43+00:00"
     },
     {
       "id": "improving-gpt-5-6-sol-in-chatgpt-and-expanding-acc",
@@ -50,7 +50,7 @@
       "status": "可领",
       "note": "自动抓取自 OpenAI News，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T08:38:16+00:00"
+      "last_verified_at": "2026-12-25T08:50:43+00:00"
     },
     {
       "id": "introducing-together-storage-accelerator-fast-free",
@@ -63,7 +63,7 @@
       "status": "可领",
       "note": "自动抓取自 Together AI Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T08:38:16+00:00"
+      "last_verified_at": "2026-12-25T08:50:43+00:00"
     },
     {
       "id": "muse-ember-1-1-now-available-on-ai-gateway-for-fre",
@@ -76,7 +76,7 @@
       "status": "可领",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T08:38:16+00:00"
+      "last_verified_at": "2026-12-25T08:50:43+00:00"
     },
     {
       "id": "quiverai-arrow-2-5-and-arrow-2-5-telos-now-availab",
@@ -89,7 +89,7 @@
       "status": "可领",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T08:38:16+00:00"
+      "last_verified_at": "2026-12-25T08:50:43+00:00"
     },
     {
       "id": "tinsel-alpha-is-now-available-in-stealth-for-free-",
@@ -102,7 +102,7 @@
       "status": "可领",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T08:38:16+00:00"
+      "last_verified_at": "2026-12-25T08:50:43+00:00"
     },
     {
       "id": "raven-1-now-available-on-ai-gateway-for-free",
@@ -115,7 +115,7 @@
       "status": "可领",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T08:38:16+00:00"
+      "last_verified_at": "2026-12-25T08:50:43+00:00"
     }
   ]
 }

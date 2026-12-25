@@ -244,7 +244,7 @@ def main():
         print(f"飞书响应：{json.dumps(result, ensure_ascii=False)}")
         for item_id in mark_ids:
             state[item_id] = today_str
-        print(f"已推送{label}：{len(mark_ids)} 条")
+        print(f"已推送{label}")
         return True
 
     # 1. 每日日报：每天只推一次，包含统计、到期与新增

@@ -14,6 +14,11 @@
 
 | 福利 | 分类 | 额度 / 时长 | 截止 | 难度 | 状态 | 来源 | 校验 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Lightchain Builders 免费 API 额度 | Token | 1,000 LCAI 免费额度，优秀项目共享 5,500 美元奖金池 | 2027-01-30 | ★★★ | 可领 | [链接](https://blog.lightchain.ai/blog-details/build-with-lightchain-free-api-credits-to-build-open-ai-tools) | 2026-12-25 |
+| WorkBuddy 国际版 Hy4.1 Flash 限时免费 | 会员 | 限时免费使用，官方口径 Free until Jan 31, 2027 | 2027-01-31 | ★ | 可领 | [链接](https://x.com/WorkBuddy_AI/status/2136006847828201710) | 2026-12-25 |
+| Claude SMB Workshop（Denver 场） | 会员 | 免费参加，含 1 个月 Claude Max | 2027-02-04 | ★★★ | 可领 | [链接](https://anthropic.swoogo.com/claude-smb-workshop-denver/rta) | 2026-12-25 |
+| ADC × CapCut AI 创作赛 | 其他 | 可申请 CapCut AI credits，总奖金 36,000 美元 | 2027-02-20 | ★★★ | 可领 | [链接](https://www.oneclub.org/press/-adc106-capcutai-launch) | 2026-12-25 |
+| 阿里云学生模型抵扣金 300 元 | 其他 | 在读学生认证后领 300 元模型抵扣金，领后 1 年有效 | 2027-03-31 | ★★ | 可领 | [链接](https://help.aliyun.com/en/model-studio/introduction-to-yungongkaiwu) | 2026-12-25 |
 | Cloudflare Workers 免费套餐 | 云服务器 | 每日免费请求额度，含 KV、D1、R2 免费容量 | 长期 | ★ | 可领 | [链接](https://developers.cloudflare.com/workers/platform/pricing/) | 2026-12-25 |
 | Google AI Studio / Gemini API 免费层 | Token | 免费层按模型提供每日请求额度，无需绑卡 | 长期 | ★ | 可领 | [链接](https://ai.google.dev/gemini-api/docs/pricing) | 2026-12-25 |
 | Google Colab 免费 GPU 时长 | GPU | 免费 T4 等 GPU 时长，按账号动态配额 | 长期 | ★ | 可领 | [链接](https://colab.research.google.com/) | 2026-12-25 |
@@ -23,8 +28,15 @@
 | QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 可领 | [链接](https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free) | 2026-12-25 |
 | Tinsel Alpha is now available in stealth for free on AI Gateway | 云服务器 | 待核实 | 长期 | ★★ | 可领 | [链接](https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway) | 2026-12-25 |
 | raven-1 now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 可领 | [链接](https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free) | 2026-12-25 |
+| SCNet 新客免费 Token | Token | 新用户注册领 1000 万 Token | 2026-12-31 | ★★ | 即将过期 | [链接](https://www.scnet.cn/home/subject/maas/index.html) | 2026-12-25 |
+| ScaleDown 12 月限免模型 | Token | 五款专用模型 12 月免费，另有 50M tokens 起步额度 | 2026-12-31 | ★ | 即将过期 | [链接](https://docs.scaledown.ai/introduction) | 2026-12-25 |
+| 七牛 Conatus 每日免费 Token | Token | 实名每日 1 亿 Token；单笔充值超 100 元后每日 10 亿 | 2026-12-31 | ★★ | 即将过期 | [链接](https://www.qiniu.com/ai/free-models/conatus-2026) | 2026-12-25 |
+| 华为云码道新用户积分 | 其他 | 新用户注册 300 积分，发放后 30 天有效 | 2026-12-31 | ★★ | 即将过期 | [链接](https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html) | 2026-12-25 |
+| 微信小程序成长计划二期 | Token | 10 亿 Token + 10 万张 AI 生图，资源包 6 个月有效 | 2026-12-31 | ★★★ | 即将过期 | [链接](https://docs.cloudbase.net/en/ai/ai-inspire-plan) | 2026-12-25 |
+| 腾讯 TokenHub 新人体验包 | Token | 各语言与多模态理解模型各 100 万 Token，有效期 1 年 | 2026-12-31 | ★★ | 即将过期 | [链接](https://cloud.tencent.com/document/product/1823/130053) | 2026-12-25 |
+| 腾讯混元生 3D 新人积分 | 其他 | Hy3D 每模型 500 积分，其余每模型 100 积分，领后 1 年有效 | 2026-12-31 | ★★ | 即将过期 | [链接](https://cloud.tencent.com/document/product/1823/130053) | 2026-12-25 |
 
-> 最近更新：2026-12-25　｜　共 9 条
+> 最近更新：2026-12-25　｜　共 21 条
 
 <!-- BENEFITS:END -->
 

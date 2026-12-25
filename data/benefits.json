@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:52:54+00:00",
+  "updated_at": "2026-12-25T17:00:08+08:00",
   "items": [
     {
       "id": "google-ai-studio-free-tier",
@@ -12,7 +12,7 @@
       "status": "可领",
       "note": "需 Google 账号；部分地区需要网络条件",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T08:52:54+00:00"
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
     },
     {
       "id": "cloudflare-workers-free-plan",
@@ -25,7 +25,7 @@
       "status": "可领",
       "note": "适合跑轻量 API 与定时任务",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T08:52:54+00:00"
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
     },
     {
       "id": "google-colab-free-gpu",
@@ -38,7 +38,7 @@
       "status": "可领",
       "note": "长时间空闲会被断开，额度非固定",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T08:52:54+00:00"
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
     },
     {
       "id": "improving-gpt-5-6-sol-in-chatgpt-and-expanding-acc",
@@ -51,7 +51,7 @@
       "status": "可领",
       "note": "自动抓取自 OpenAI News，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T08:52:54+00:00"
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
     },
     {
       "id": "introducing-together-storage-accelerator-fast-free",
@@ -64,7 +64,7 @@
       "status": "可领",
       "note": "自动抓取自 Together AI Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T08:52:54+00:00"
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
     },
     {
       "id": "raven-1-now-available-on-ai-gateway-for-free",
@@ -77,7 +77,7 @@
       "status": "可领",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T08:52:54+00:00"
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
     },
     {
       "id": "quiverai-arrow-2-5-and-arrow-2-5-telos-now-availab",
@@ -90,7 +90,7 @@
       "status": "可领",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T08:52:54+00:00"
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
     },
     {
       "id": "muse-ember-1-1-now-available-on-ai-gateway-for-fre",
@@ -103,7 +103,7 @@
       "status": "可领",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T08:52:54+00:00"
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
     },
     {
       "id": "tinsel-alpha-is-now-available-in-stealth-for-free-",
@@ -116,7 +116,163 @@
       "status": "可领",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T08:52:54+00:00"
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
+    },
+    {
+      "id": "qiniu-conatus-100m-daily",
+      "name": "七牛 Conatus 每日免费 Token",
+      "category": "Token",
+      "source_url": "https://www.qiniu.com/ai/free-models/conatus-2026",
+      "value": "实名每日 1 亿 Token；单笔充值超 100 元后每日 10 亿",
+      "deadline": "2026-12-31",
+      "difficulty": 2,
+      "status": "即将过期",
+      "note": "需实名认证，额度按日发放，当日不用不累计",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
+    },
+    {
+      "id": "scnet-new-user-10m-tokens",
+      "name": "SCNet 新客免费 Token",
+      "category": "Token",
+      "source_url": "https://www.scnet.cn/home/subject/maas/index.html",
+      "value": "新用户注册领 1000 万 Token",
+      "deadline": "2026-12-31",
+      "difficulty": 2,
+      "status": "即将过期",
+      "note": "限新用户注册；0.1 元包另计",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
+    },
+    {
+      "id": "tencent-tokenhub-new-user-pack",
+      "name": "腾讯 TokenHub 新人体验包",
+      "category": "Token",
+      "source_url": "https://cloud.tencent.com/document/product/1823/130053",
+      "value": "各语言与多模态理解模型各 100 万 Token，有效期 1 年",
+      "deadline": "2026-12-31",
+      "difficulty": 2,
+      "status": "即将过期",
+      "note": "需腾讯云实名；每个模型限领一次",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
+    },
+    {
+      "id": "tencent-hunyuan-3d-new-user-points",
+      "name": "腾讯混元生 3D 新人积分",
+      "category": "其他",
+      "source_url": "https://cloud.tencent.com/document/product/1823/130053",
+      "value": "Hy3D 每模型 500 积分，其余每模型 100 积分，领后 1 年有效",
+      "deadline": "2026-12-31",
+      "difficulty": 2,
+      "status": "即将过期",
+      "note": "限 TokenHub 内 Hy3D 模型，每主账号每模型一次",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
+    },
+    {
+      "id": "wechat-miniapp-ai-inspire-2",
+      "name": "微信小程序成长计划二期",
+      "category": "Token",
+      "source_url": "https://docs.cloudbase.net/en/ai/ai-inspire-plan",
+      "value": "10 亿 Token + 10 万张 AI 生图，资源包 6 个月有效",
+      "deadline": "2026-12-31",
+      "difficulty": 3,
+      "status": "即将过期",
+      "note": "需小程序/小游戏账号，一账号限一次；额度限小程序内调用，不是通用 API Key",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
+    },
+    {
+      "id": "huawei-codearts-new-user-points",
+      "name": "华为云码道新用户积分",
+      "category": "其他",
+      "source_url": "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html",
+      "value": "新用户注册 300 积分，发放后 30 天有效",
+      "deadline": "2026-12-31",
+      "difficulty": 2,
+      "status": "即将过期",
+      "note": "仅限码道产品内使用",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
+    },
+    {
+      "id": "scaledown-december-free-models",
+      "name": "ScaleDown 12 月限免模型",
+      "category": "Token",
+      "source_url": "https://docs.scaledown.ai/introduction",
+      "value": "五款专用模型 12 月免费，另有 50M tokens 起步额度",
+      "deadline": "2026-12-31",
+      "difficulty": 1,
+      "status": "即将过期",
+      "note": "官网未明确是否限量，以文档说明为准；免绑卡",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
+    },
+    {
+      "id": "workbuddy-intl-hy41-flash-free",
+      "name": "WorkBuddy 国际版 Hy4.1 Flash 限时免费",
+      "category": "会员",
+      "source_url": "https://x.com/WorkBuddy_AI/status/2136006847828201710",
+      "value": "限时免费使用，官方口径 Free until Jan 31, 2027",
+      "deadline": "2027-01-31",
+      "difficulty": 1,
+      "status": "可领",
+      "note": "仅国际版账号/客户端，客户端内使用，不发放 API Key",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
+    },
+    {
+      "id": "lightchain-builder-credits",
+      "name": "Lightchain Builders 免费 API 额度",
+      "category": "Token",
+      "source_url": "https://blog.lightchain.ai/blog-details/build-with-lightchain-free-api-credits-to-build-open-ai-tools",
+      "value": "1,000 LCAI 免费额度，优秀项目共享 5,500 美元奖金池",
+      "deadline": "2027-01-30",
+      "difficulty": 3,
+      "status": "可领",
+      "note": "需提交开源项目作品；项目预算用完即止，日期可能调整",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
+    },
+    {
+      "id": "adc-capcut-ai-credits",
+      "name": "ADC × CapCut AI 创作赛",
+      "category": "其他",
+      "source_url": "https://www.oneclub.org/press/-adc106-capcutai-launch",
+      "value": "可申请 CapCut AI credits，总奖金 36,000 美元",
+      "deadline": "2027-02-20",
+      "difficulty": 3,
+      "status": "可领",
+      "note": "须用 CapCut AI 制作参赛作品，credits 数量官方未公布",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
+    },
+    {
+      "id": "aliyun-student-300-cny-credit",
+      "name": "阿里云学生模型抵扣金 300 元",
+      "category": "其他",
+      "source_url": "https://help.aliyun.com/en/model-studio/introduction-to-yungongkaiwu",
+      "value": "在读学生认证后领 300 元模型抵扣金，领后 1 年有效",
+      "deadline": "2027-03-31",
+      "difficulty": 2,
+      "status": "可领",
+      "note": "限中国高校在读学生并完成学生认证；部分商品不可抵扣",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
+    },
+    {
+      "id": "claude-smb-workshop-denver",
+      "name": "Claude SMB Workshop（Denver 场）",
+      "category": "会员",
+      "source_url": "https://anthropic.swoogo.com/claude-smb-workshop-denver/rta",
+      "value": "免费参加，含 1 个月 Claude Max",
+      "deadline": "2027-02-04",
+      "difficulty": 3,
+      "status": "可领",
+      "note": "线下活动，面向 5–500 人企业主/高管，需申请审核，席位有限",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-25T17:00:08+08:00"
     }
   ]
 }

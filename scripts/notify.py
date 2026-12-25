@@ -241,6 +241,7 @@ def main():
         code = result.get("code", result.get("StatusCode", 0))
         if code not in (0, None):
             sys.exit(f"飞书返回异常：{result}")
+        print(f"飞书响应：{json.dumps(result, ensure_ascii=False)}")
         for item_id in mark_ids:
             state[item_id] = today_str
         print(f"已推送{label}：{len(mark_ids)} 条")

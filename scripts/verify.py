@@ -45,6 +45,8 @@ def parse_date(value):
 
 
 def next_status(item, http_code, today):
+    if item.get("value") == "待核实":
+        return "待验证"
     if http_code in (404, 410):
         return "已结束"
     deadline = parse_date(item.get("deadline"))

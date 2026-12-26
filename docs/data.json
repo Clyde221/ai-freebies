@@ -196,32 +196,6 @@
       "last_verified_at": "2026-12-26T12:14:43+00:00"
     },
     {
-      "id": "improving-gpt-5-6-sol-in-chatgpt-and-expanding-acc",
-      "name": "Improving GPT‑5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users",
-      "category": "Token",
-      "source_url": "https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt",
-      "value": "待核实",
-      "deadline": null,
-      "difficulty": 2,
-      "status": "可领",
-      "note": "自动抓取自 OpenAI News，需人工确认是否为真实可领福利",
-      "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-26T12:14:43+00:00"
-    },
-    {
-      "id": "introducing-together-storage-accelerator-fast-free",
-      "name": "Introducing Together Storage Accelerator: fast, free data caching for your GPU cluster",
-      "category": "Token",
-      "source_url": "https://www.together.ai/blog/introducing-together-storage-accelerator",
-      "value": "待核实",
-      "deadline": null,
-      "difficulty": 2,
-      "status": "可领",
-      "note": "自动抓取自 Together AI Blog，需人工确认是否为真实可领福利",
-      "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-26T12:14:43+00:00"
-    },
-    {
       "id": "moss-mova-11-free-credits",
       "name": "MOSS-MOVA-1.1 视频生成限时 0 积分",
       "category": "其他",
@@ -231,19 +205,6 @@
       "difficulty": 2,
       "status": "可领",
       "note": "需 MOSS 账号与 API Key；并发上限 3 任务/用户；截止官方未公布",
-      "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-26T12:14:43+00:00"
-    },
-    {
-      "id": "muse-ember-1-1-now-available-on-ai-gateway-for-fre",
-      "name": "Muse Ember 1.1 now available on AI Gateway for free",
-      "category": "云服务器",
-      "source_url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
-      "value": "待核实",
-      "deadline": null,
-      "difficulty": 2,
-      "status": "可领",
-      "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
       "last_verified_at": "2026-12-26T12:14:43+00:00"
     },
@@ -313,19 +274,6 @@
       "last_verified_at": "2026-12-26T12:14:43+00:00"
     },
     {
-      "id": "quiverai-arrow-2-5-and-arrow-2-5-telos-now-availab",
-      "name": "QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free",
-      "category": "云服务器",
-      "source_url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
-      "value": "待核实",
-      "deadline": null,
-      "difficulty": 2,
-      "status": "可领",
-      "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
-      "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-26T12:14:43+00:00"
-    },
-    {
       "id": "somark-oxr-free-parser",
       "name": "SoMark OXR 免费文档解析",
       "category": "其他",
@@ -335,19 +283,6 @@
       "difficulty": 1,
       "status": "可领",
       "note": "无稳定性保证；期限以承载为准",
-      "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-26T12:14:43+00:00"
-    },
-    {
-      "id": "tinsel-alpha-is-now-available-in-stealth-for-free-",
-      "name": "Tinsel Alpha is now available in stealth for free on AI Gateway",
-      "category": "云服务器",
-      "source_url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
-      "value": "待核实",
-      "deadline": null,
-      "difficulty": 2,
-      "status": "可领",
-      "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
       "last_verified_at": "2026-12-26T12:14:43+00:00"
     },
@@ -374,19 +309,6 @@
       "difficulty": 1,
       "status": "可领",
       "note": "免绑卡；限 Zed 产品内及指定模型",
-      "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-26T12:14:43+00:00"
-    },
-    {
-      "id": "raven-1-now-available-on-ai-gateway-for-free",
-      "name": "raven-1 now available on AI Gateway for free",
-      "category": "云服务器",
-      "source_url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
-      "value": "待核实",
-      "deadline": null,
-      "difficulty": 2,
-      "status": "可领",
-      "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
       "last_verified_at": "2026-12-26T12:14:43+00:00"
     },
@@ -660,6 +582,84 @@
       "difficulty": 2,
       "status": "即将过期",
       "note": "限 TokenHub 内 Hy3D 模型，每主账号每模型一次",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-26T12:14:43+00:00"
+    },
+    {
+      "id": "improving-gpt-5-6-sol-in-chatgpt-and-expanding-acc",
+      "name": "Improving GPT‑5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users",
+      "category": "Token",
+      "source_url": "https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt",
+      "value": "待核实",
+      "deadline": null,
+      "difficulty": 2,
+      "status": "待验证",
+      "note": "自动抓取自 OpenAI News，需人工确认是否为真实可领福利",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-26T12:14:43+00:00"
+    },
+    {
+      "id": "introducing-together-storage-accelerator-fast-free",
+      "name": "Introducing Together Storage Accelerator: fast, free data caching for your GPU cluster",
+      "category": "Token",
+      "source_url": "https://www.together.ai/blog/introducing-together-storage-accelerator",
+      "value": "待核实",
+      "deadline": null,
+      "difficulty": 2,
+      "status": "待验证",
+      "note": "自动抓取自 Together AI Blog，需人工确认是否为真实可领福利",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-26T12:14:43+00:00"
+    },
+    {
+      "id": "muse-ember-1-1-now-available-on-ai-gateway-for-fre",
+      "name": "Muse Ember 1.1 now available on AI Gateway for free",
+      "category": "云服务器",
+      "source_url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+      "value": "待核实",
+      "deadline": null,
+      "difficulty": 2,
+      "status": "待验证",
+      "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-26T12:14:43+00:00"
+    },
+    {
+      "id": "quiverai-arrow-2-5-and-arrow-2-5-telos-now-availab",
+      "name": "QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free",
+      "category": "云服务器",
+      "source_url": "https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free",
+      "value": "待核实",
+      "deadline": null,
+      "difficulty": 2,
+      "status": "待验证",
+      "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-26T12:14:43+00:00"
+    },
+    {
+      "id": "tinsel-alpha-is-now-available-in-stealth-for-free-",
+      "name": "Tinsel Alpha is now available in stealth for free on AI Gateway",
+      "category": "云服务器",
+      "source_url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+      "value": "待核实",
+      "deadline": null,
+      "difficulty": 2,
+      "status": "待验证",
+      "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
+      "added_at": "2026-12-25",
+      "last_verified_at": "2026-12-26T12:14:43+00:00"
+    },
+    {
+      "id": "raven-1-now-available-on-ai-gateway-for-free",
+      "name": "raven-1 now available on AI Gateway for free",
+      "category": "云服务器",
+      "source_url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
+      "value": "待核实",
+      "deadline": null,
+      "difficulty": 2,
+      "status": "待验证",
+      "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
       "last_verified_at": "2026-12-26T12:14:43+00:00"
     }

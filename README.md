@@ -29,21 +29,15 @@
 | Google AI Pro 学生免费 12 个月 | 会员 | 美国高校学生 12 个月 Google AI Pro 试用 0 元 | 长期 | ★★★ | 可领 | [链接](https://support.google.com/googleone/answer/17422238) | 2026-12-26 |
 | Google AI Studio / Gemini API 免费层 | Token | 免费层按模型提供每日请求额度，无需绑卡 | 长期 | ★ | 可领 | [链接](https://ai.google.dev/gemini-api/docs/pricing) | 2026-12-26 |
 | Google Colab 免费 GPU 时长 | GPU | 免费 T4 等 GPU 时长，按账号动态配额 | 长期 | ★ | 可领 | [链接](https://colab.research.google.com/) | 2026-12-26 |
-| Improving GPT‑5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users | Token | 待核实 | 长期 | ★★ | 可领 | [链接](https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt) | 2026-12-26 |
-| Introducing Together Storage Accelerator: fast, free data caching for your GPU cluster | Token | 待核实 | 长期 | ★★ | 可领 | [链接](https://www.together.ai/blog/introducing-together-storage-accelerator) | 2026-12-26 |
 | MOSS-MOVA-1.1 视频生成限时 0 积分 | 其他 | 音画同步视频生成 4–15 秒、480p/768p，0 credits | 长期 | ★★ | 可领 | [链接](https://platform.moss.cn/en/docs/models/moss-mova-1.1) | 2026-12-26 |
-| Muse Ember 1.1 now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 可领 | [链接](https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free) | 2026-12-26 |
 | OpenAI Codex 学生 100 美元额度 | Token | 2,500 credits（等值 100 美元）用于 Codex，发放后 12 个月有效 | 长期 | ★★★ | 可领 | [链接](https://help.openai.com/en/articles/20001147-codex-credits-for-students-terms-of-service) | 2026-12-26 |
 | OpenCode 限时免费模型 | 会员 | 11 款模型限时 Free（含 Hy4.1 flash、DeepSeek V4.1 Flash） | 长期 | ★ | 可领 | [链接](https://opencode.ai/docs/console/models) | 2026-12-26 |
 | OpenRouter Inworld 免费模型 | 其他 | Realtime STT-1.5、TTS-2 Flash、TTS-2 三个 free 版 $0 | 长期 | ★ | 可领 | [链接](https://openrouter.ai/inworld) | 2026-12-26 |
 | PhanthyWork 免费套餐 | 其他 | 每 30 天发放 3,000 积分，另有每日签到 300 | 长期 | ★★ | 可领 | [链接](https://code.phanthy.com/work/activities) | 2026-12-26 |
 | Qoder CN 新人试用 | 会员 | 新用户 2 周 Pro 试用 + 300 Credits | 长期 | ★ | 可领 | [链接](https://www.qoder.cn/activities) | 2026-12-26 |
-| QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 可领 | [链接](https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free) | 2026-12-26 |
 | SoMark OXR 免费文档解析 | 其他 | 免费解析 API，无需注册或 Key，排队处理 | 长期 | ★ | 可领 | [链接](https://github.com/SoMarkAI/OXR) | 2026-12-26 |
-| Tinsel Alpha is now available in stealth for free on AI Gateway | 云服务器 | 待核实 | 长期 | ★★ | 可领 | [链接](https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway) | 2026-12-26 |
 | ZCode 新用户体验 | 会员 | 5 天每天 800 万 Token（GLM-5.4 300 万 + GLM-5.3-Flash 500 万） | 长期 | ★ | 可领 | [链接](https://code.z.ai/cn/docs/configuration) | 2026-12-26 |
 | Zed Pro 14 天试用 | 会员 | Pro 14 天免费试用，含 5 美元 GPT-6 Luna 用量 | 长期 | ★ | 可领 | [链接](https://zed.dev/pricing) | 2026-12-26 |
-| raven-1 now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 可领 | [链接](https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free) | 2026-12-26 |
 | 七牛 Nemotron 3 Ultra 免费版 | Token | Nemotron 3 Ultra 550B 免费版本，100 万上下文 | 长期 | ★★ | 可领 | [链接](https://www.qiniu.com/ai/models) | 2026-12-26 |
 | 云知声 U2-Decision 限免 | Token | 输入/缓存/输出均 0 元，100 RPM | 长期 | ★★ | 可领 | [链接](https://maas.unisound.com/model-hub/u2-decision) | 2026-12-26 |
 | 优刻得星图新客算力金 | 云服务器 | 新客注册并实名领 25 元星力卡 | 长期 | ★★ | 可领 | [链接](https://www.ucloud.cn/site/active/astraflow-credit) | 2026-12-26 |
@@ -65,6 +59,12 @@
 | 微信小程序成长计划二期 | Token | 10 亿 Token + 10 万张 AI 生图，资源包 6 个月有效 | 2026-12-31 | ★★★ | 即将过期 | [链接](https://docs.cloudbase.net/en/ai/ai-inspire-plan) | 2026-12-26 |
 | 腾讯 TokenHub 新人体验包 | Token | 各语言与多模态理解模型各 100 万 Token，有效期 1 年 | 2026-12-31 | ★★ | 即将过期 | [链接](https://cloud.tencent.com/document/product/1823/130053) | 2026-12-26 |
 | 腾讯混元生 3D 新人积分 | 其他 | Hy3D 每模型 500 积分，其余每模型 100 积分，领后 1 年有效 | 2026-12-31 | ★★ | 即将过期 | [链接](https://cloud.tencent.com/document/product/1823/130053) | 2026-12-26 |
+| Improving GPT‑5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users | Token | 待核实 | 长期 | ★★ | 待验证 | [链接](https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt) | 2026-12-26 |
+| Introducing Together Storage Accelerator: fast, free data caching for your GPU cluster | Token | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.together.ai/blog/introducing-together-storage-accelerator) | 2026-12-26 |
+| Muse Ember 1.1 now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free) | 2026-12-26 |
+| QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free) | 2026-12-26 |
+| Tinsel Alpha is now available in stealth for free on AI Gateway | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway) | 2026-12-26 |
+| raven-1 now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free) | 2026-12-26 |
 
 > 最近更新：2026-12-26　｜　共 51 条
 

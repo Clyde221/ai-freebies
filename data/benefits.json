@@ -48,7 +48,7 @@
       "value": "待核实",
       "deadline": null,
       "difficulty": 2,
-      "status": "可领",
+      "status": "待验证",
       "note": "自动抓取自 OpenAI News，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
       "last_verified_at": "2026-12-26T12:14:43+00:00"
@@ -61,7 +61,7 @@
       "value": "待核实",
       "deadline": null,
       "difficulty": 2,
-      "status": "可领",
+      "status": "待验证",
       "note": "自动抓取自 Together AI Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
       "last_verified_at": "2026-12-26T12:14:43+00:00"
@@ -74,7 +74,7 @@
       "value": "待核实",
       "deadline": null,
       "difficulty": 2,
-      "status": "可领",
+      "status": "待验证",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
       "last_verified_at": "2026-12-26T12:14:43+00:00"
@@ -87,7 +87,7 @@
       "value": "待核实",
       "deadline": null,
       "difficulty": 2,
-      "status": "可领",
+      "status": "待验证",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
       "last_verified_at": "2026-12-26T12:14:43+00:00"
@@ -100,7 +100,7 @@
       "value": "待核实",
       "deadline": null,
       "difficulty": 2,
-      "status": "可领",
+      "status": "待验证",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
       "last_verified_at": "2026-12-26T12:14:43+00:00"
@@ -113,7 +113,7 @@
       "value": "待核实",
       "deadline": null,
       "difficulty": 2,
-      "status": "可领",
+      "status": "待验证",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
       "last_verified_at": "2026-12-26T12:14:43+00:00"

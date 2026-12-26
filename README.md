@@ -47,7 +47,7 @@
 | 小米 MiMo V2.5 语音合成限免 | 其他 | 三款 TTS 模型限时免费，每款 100 RPM | 长期 | ★★ | 可领 | [链接](https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go) | 2026-12-26 |
 | 小红书 dots3-note Preview 免费 | Token | 当前免费体验不收费，60 RPM、512K 上下文 | 长期 | ★★ | 可领 | [链接](https://dots.ai/platform/docs) | 2026-12-26 |
 | 智谱 GLM Coding Plan 体验卡 | 会员 | 未订阅用户免费领 7 天体验卡，含 2,000 体验积分 | 长期 | ★★ | 可领 | [链接](https://bigmodel.cn/activity/trial-card/M6Z9WYFYMJ) | 2026-12-26 |
-| 硅基流动免费模型与注册赠额 | Token | 多款模型标价 0 元可直接调用（如 Xing4.0-29B、Hunyuan-MT-7B、GLM-Z1-9B-0414）；新用户注册另赠额度，具体数额以注册页为准 | 长期 | ★★ | 可领 | [链接](https://siliconflow.cn/pricing) | 未校验 |
+| 硅基流动免费模型与注册赠额 | Token | 多款模型标价 0 元可直接调用（如 Xing4.0-29B、Hunyuan-MT-7B、GLM-Z1-9B-0414）；新用户注册另赠额度，具体数额以注册页为准 | 长期 | ★★ | 可领 | [链接](https://siliconflow.cn/pricing) · [领取（含推荐）](https://cloud.siliconflow.cn/i/MSeMasG1) | 未校验 |
 | 秒悟 Meoo 新用户积分 | 其他 | 个人版新用户 5,000 积分 | 长期 | ★★ | 可领 | [链接](https://www.aliyun.com/benefit/scene/meoo) · [领取（含推荐）](https://www.aliyun.com/benefit/scene/meoo?userCode=8pwsu0k8) | 2026-12-26 |
 | 腾讯云云产品免费体验馆 | 云服务器 | 超 60 款云产品免费试用（企业 60+、个人 50+、会员专属 6 款），例如 CVM 蜂驰型 7 天、智能体开发平台体验版 1 个月、OrcaTerm 专业版 1 个月 | 长期 | ★★ | 可领 | [链接](https://cloud.tencent.com/act/pro/free) | 未校验 |
 | 腾讯云新用户上云福利专区（代金券与买赠） | 其他 | 服务器买 1 年送 3 个月、可领 3780 元代金券包、全线产品低至 0.7 折（付费特惠，不是免费额度） | 长期 | ★★★ | 可领 | [链接](https://cloud.tencent.com/act/pro/cps_3) · [领取（含推荐）](https://curl.qcloud.com/vX5gIrt8) | 未校验 |

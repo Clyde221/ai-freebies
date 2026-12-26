@@ -71,6 +71,9 @@ function render() {
   if (!items.length) { list.innerHTML = '<div class="empty">没有匹配的记录</div>'; return; }
   list.innerHTML = items.map(i => {
     const verified = i.last_verified_at ? i.last_verified_at.slice(0, 10) : '未校验';
+    const claim = i.claim_url
+      ? `<a href="${esc(i.claim_url)}" target="_blank" rel="noopener sponsored">领取${i.referral ? '（含推荐）' : ''}</a>`
+      : '';
     return `<article class="card">
       <h2>${esc(i.name)}</h2>
       <div class="meta">
@@ -81,7 +84,7 @@ function render() {
       </div>
       <p class="value">${esc(i.value)}</p>
       <div class="foot">
-        <a href="${esc(i.source_url)}" target="_blank" rel="noopener">官方来源</a>
+        <span><a href="${esc(i.source_url)}" target="_blank" rel="noopener">官方来源</a>${claim ? ' · ' + claim : ''}</span>
         <span>校验 ${esc(verified)}</span>
       </div>
     </article>`;

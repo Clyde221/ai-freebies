@@ -16,6 +16,8 @@
           "name": { "type": "string", "minLength": 2, "description": "福利名称" },
           "category": { "enum": ["Token", "会员", "云服务器", "GPU", "其他"], "description": "分类" },
           "source_url": { "type": "string", "format": "uri", "description": "官方来源链接，领不到时用户能自行核对" },
+          "claim_url": { "type": ["string", "null"], "format": "uri", "description": "领取 / 注册入口，可带推荐参数；为 null 或不填表示直接用 source_url" },
+          "referral": { "type": "boolean", "description": "claim_url 是否含推荐 / 返利参数，为 true 时看板标注「含推荐」" },
           "value": { "type": "string", "description": "额度 / 时长，例如 100 万 Token/月、12 个月" },
           "deadline": { "type": ["string", "null"], "format": "date", "description": "截止日期，长期有效填 null" },
           "difficulty": { "type": "integer", "minimum": 1, "maximum": 3, "description": "领取难度：1 容易 / 2 需注册或认证 / 3 需信用卡或审核" },

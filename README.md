@@ -12,7 +12,7 @@
 
 <!-- BENEFITS:START -->
 
-| 福利 | 分类 | 额度 / 时长 | 截止 | 难度 | 状态 | 来源 | 校验 |
+| 福利 | 分类 | 额度 / 时长 | 截止 | 难度 | 状态 | 来源 / 领取 | 校验 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Lightchain Builders 免费 API 额度 | Token | 1,000 LCAI 免费额度，优秀项目共享 5,500 美元奖金池 | 2027-01-30 | ★★★ | 可领 | [链接](https://blog.lightchain.ai/blog-details/build-with-lightchain-free-api-credits-to-build-open-ai-tools) | 2026-12-26 |
 | WorkBuddy 国际版 Hy4.1 Flash 限时免费 | 会员 | 限时免费使用，官方口径 Free until Jan 31, 2027 | 2027-01-31 | ★ | 可领 | [链接](https://x.com/WorkBuddy_AI/status/2136006847828201710) | 2026-12-26 |
@@ -118,6 +118,8 @@ python scripts/notify.py --dry-run
 | `name` | 福利名称 |
 | `category` | Token / 会员 / 云服务器 / GPU / 其他 |
 | `source_url` | 官方来源链接，必备 |
+| `claim_url` | 领取 / 注册入口，可带推荐参数；为空表示直接用 `source_url` |
+| `referral` | `claim_url` 是否含推荐 / 返利参数，为 `true` 时看板标注「含推荐」 |
 | `value` | 额度或时长 |
 | `deadline` | 截止日期，长期有效为 `null` |
 | `difficulty` | 1 容易 / 2 需注册或认证 / 3 需信用卡或审核 |
@@ -141,6 +143,7 @@ python scripts/notify.py --dry-run
 ## 边界
 
 - 只做**信息聚合**：不代注册、不代领、不批量注册、不刷量、不提供绕过风控的方法
+- 含推荐 / 返利参数的领取入口一律在看板上标注「含推荐」，不做未标注的推广
 - 状态由脚本校验 + 人工复核，但活动规则以官方页面为准，领取失败请以来源链接核实
 - 抓取仅针对公开页面与 RSS，遵守目标站 robots.txt 与服务条款
 

@@ -13,6 +13,7 @@
 
 - 只改 `data/benefits.json`，不改他人条目
 - `source_url` 必须是官方页面，不接受二手转载链接
+- 如需给条目加领取入口，填 `claim_url`；链接含推荐 / 返利参数时必须同时把 `referral` 设为 `true`，看板会标注「含推荐」，隐藏式推广一律拒绝
 - 新增条目 `status` 填 `待验证`，`last_verified_at` 填 `null`，交由脚本校验
 - 通过 `schema.json` 校验：PR 会自动跑 `validate.yml`（`python scripts/validate.py`），字段缺失、类型错误、枚举越界、id 格式不符都会直接失败，本地也可先跑一遍
 

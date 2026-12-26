@@ -29,9 +29,19 @@ def sort_key(item):
     )
 
 
+def link_cell(item):
+    """来源列：官方链接 + 可选的领取入口；含推荐参数的入口显式标注。"""
+    cell = "[链接]({})".format(item.get("source_url", ""))
+    claim = item.get("claim_url")
+    if claim:
+        label = "领取" if not item.get("referral") else "领取（含推荐）"
+        cell += " · [{}]({})".format(label, claim)
+    return cell
+
+
 def build_table(items):
     rows = [
-        "| 福利 | 分类 | 额度 / 时长 | 截止 | 难度 | 状态 | 来源 | 校验 |",
+        "| 福利 | 分类 | 额度 / 时长 | 截止 | 难度 | 状态 | 来源 / 领取 | 校验 |",
         "| --- | --- | --- | --- | --- | --- | --- | --- |",
     ]
     for item in items:
@@ -39,14 +49,14 @@ def build_table(items):
         verified = item.get("last_verified_at")
         verified = verified[:10] if verified else "未校验"
         rows.append(
-            "| {name} | {cat} | {value} | {deadline} | {diff} | {status} | [链接]({url}) | {verified} |".format(
+            "| {name} | {cat} | {value} | {deadline} | {diff} | {status} | {link} | {verified} |".format(
                 name=item.get("name", ""),
                 cat=item.get("category", ""),
                 value=item.get("value", "").replace("|", "\\|"),
                 deadline=deadline,
                 diff=DIFFICULTY_STARS.get(item.get("difficulty"), ""),
                 status=item.get("status", ""),
-                url=item.get("source_url", ""),
+                link=link_cell(item),
                 verified=verified,
             )
         )

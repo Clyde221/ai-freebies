@@ -47,6 +47,7 @@
 | 小米 MiMo V2.5 语音合成限免 | 其他 | 三款 TTS 模型限时免费，每款 100 RPM | 长期 | ★★ | 可领 | [链接](https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go) | 2026-12-26 |
 | 小红书 dots3-note Preview 免费 | Token | 当前免费体验不收费，60 RPM、512K 上下文 | 长期 | ★★ | 可领 | [链接](https://dots.ai/platform/docs) | 2026-12-26 |
 | 智谱 GLM Coding Plan 体验卡 | 会员 | 未订阅用户免费领 7 天体验卡，含 2,000 体验积分 | 长期 | ★★ | 可领 | [链接](https://bigmodel.cn/activity/trial-card/M6Z9WYFYMJ) | 2026-12-26 |
+| 硅基流动免费模型与注册赠额 | Token | 多款模型标价 0 元可直接调用（如 Xing4.0-29B、Hunyuan-MT-7B、GLM-Z1-9B-0414）；新用户注册另赠额度，具体数额以注册页为准 | 长期 | ★★ | 可领 | [链接](https://siliconflow.cn/pricing) | 未校验 |
 | 秒悟 Meoo 新用户积分 | 其他 | 个人版新用户 5,000 积分 | 长期 | ★★ | 可领 | [链接](https://www.aliyun.com/benefit/scene/meoo) · [领取（含推荐）](https://www.aliyun.com/benefit/scene/meoo?userCode=8pwsu0k8) | 2026-12-26 |
 | 讯飞 AStudio 新用户积分 | 其他 | 下载登录客户端领 1,000 积分，3 个月有效 | 长期 | ★ | 可领 | [链接](https://agent.xfyun.cn/studio-guide/pricing) | 2026-12-26 |
 | 阿里云免费试用中心（新客） | 云服务器 | 170+ 款云产品可免费试用，每款独立试用、互不影响；具体额度与时长见各产品试用卡片 | 长期 | ★★ | 可领 | [链接](https://free.aliyun.com/) · [领取（含推荐）](https://free.aliyun.com/?userCode=8pwsu0k8) | 未校验 |
@@ -67,7 +68,7 @@
 | Tinsel Alpha is now available in stealth for free on AI Gateway | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway) | 2026-12-26 |
 | raven-1 now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free) | 2026-12-26 |
 
-> 最近更新：2026-12-27　｜　共 52 条
+> 最近更新：2026-12-27　｜　共 53 条
 
 <!-- BENEFITS:END -->
 

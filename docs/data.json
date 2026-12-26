@@ -57,6 +57,8 @@
       "name": "阿里云学生模型抵扣金 300 元",
       "category": "其他",
       "source_url": "https://help.aliyun.com/en/model-studio/introduction-to-yungongkaiwu",
+      "claim_url": "https://university.aliyun.com/?userCode=8pwsu0k8",
+      "referral": true,
       "value": "在读学生认证后领 300 元模型抵扣金，领后 1 年有效",
       "deadline": "2027-03-31",
       "difficulty": 2,

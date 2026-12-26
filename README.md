@@ -18,7 +18,7 @@
 | WorkBuddy 国际版 Hy4.1 Flash 限时免费 | 会员 | 限时免费使用，官方口径 Free until Jan 31, 2027 | 2027-01-31 | ★ | 可领 | [链接](https://x.com/WorkBuddy_AI/status/2136006847828201710) | 2026-12-26 |
 | Claude SMB Workshop（Denver 场） | 会员 | 免费参加，含 1 个月 Claude Max | 2027-02-04 | ★★★ | 可领 | [链接](https://anthropic.swoogo.com/claude-smb-workshop-denver/rta) | 2026-12-26 |
 | ADC × CapCut AI 创作赛 | 其他 | 可申请 CapCut AI credits，总奖金 36,000 美元 | 2027-02-20 | ★★★ | 可领 | [链接](https://www.oneclub.org/press/-adc106-capcutai-launch) | 2026-12-26 |
-| 阿里云学生模型抵扣金 300 元 | 其他 | 在读学生认证后领 300 元模型抵扣金，领后 1 年有效 | 2027-03-31 | ★★ | 可领 | [链接](https://help.aliyun.com/en/model-studio/introduction-to-yungongkaiwu) | 2026-12-26 |
+| 阿里云学生模型抵扣金 300 元 | 其他 | 在读学生认证后领 300 元模型抵扣金，领后 1 年有效 | 2027-03-31 | ★★ | 可领 | [链接](https://help.aliyun.com/en/model-studio/introduction-to-yungongkaiwu) · [领取（含推荐）](https://university.aliyun.com/?userCode=8pwsu0k8) | 2026-12-26 |
 | ChatGPT for Teachers 教师免费 | 会员 | 美国 K-12 教育工作者免费工作区，含 GPT-5.1 Auto 不限消息 | 2028-06-30 | ★★★ | 可领 | [链接](https://openai.com/index/chatgpt-for-teachers/) | 2026-12-26 |
 | Claude for Teachers 教师免费 | 会员 | 美国 K-12 教育工作者免费使用 premium Claude 功能 | 2028-07-30 | ★★★ | 可领 | [链接](https://claude.com/solutions/teachers) | 2026-12-26 |
 | Agenta 注册积分 | Token | 注册送 500 bonus credits，另有每日 75 免费 credits | 长期 | ★ | 可领 | [链接](https://agenta.ai/pricing) | 2026-12-26 |

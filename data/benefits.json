@@ -667,6 +667,21 @@
       "note": "需 GitHub 账号；免费额度有每分钟与每天请求上限",
       "added_at": "2026-12-25",
       "last_verified_at": "2026-12-26T14:58:47+00:00"
+    },
+    {
+      "id": "aliyun-free-trial-center",
+      "name": "阿里云免费试用中心（新客）",
+      "category": "云服务器",
+      "source_url": "https://free.aliyun.com/",
+      "claim_url": "https://free.aliyun.com/?userCode=8pwsu0k8",
+      "referral": true,
+      "value": "170+ 款云产品可免费试用，每款独立试用、互不影响；具体额度与时长见各产品试用卡片",
+      "deadline": null,
+      "difficulty": 2,
+      "status": "可领",
+      "note": "仅限产品新用户：需完成个人实名或企业认证，且该产品无试用/购买记录；必须从试用中心页面开通才计入权益，每账号每产品仅一次",
+      "added_at": "2026-12-27",
+      "last_verified_at": null
     }
   ]
 }

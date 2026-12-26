@@ -49,6 +49,7 @@
 | 智谱 GLM Coding Plan 体验卡 | 会员 | 未订阅用户免费领 7 天体验卡，含 2,000 体验积分 | 长期 | ★★ | 可领 | [链接](https://bigmodel.cn/activity/trial-card/M6Z9WYFYMJ) | 2026-12-26 |
 | 秒悟 Meoo 新用户积分 | 其他 | 个人版新用户 5,000 积分 | 长期 | ★★ | 可领 | [链接](https://www.aliyun.com/benefit/scene/meoo) · [领取（含推荐）](https://www.aliyun.com/benefit/scene/meoo?userCode=8pwsu0k8) | 2026-12-26 |
 | 讯飞 AStudio 新用户积分 | 其他 | 下载登录客户端领 1,000 积分，3 个月有效 | 长期 | ★ | 可领 | [链接](https://agent.xfyun.cn/studio-guide/pricing) | 2026-12-26 |
+| 阿里云免费试用中心（新客） | 云服务器 | 170+ 款云产品可免费试用，每款独立试用、互不影响；具体额度与时长见各产品试用卡片 | 长期 | ★★ | 可领 | [链接](https://free.aliyun.com/) · [领取（含推荐）](https://free.aliyun.com/?userCode=8pwsu0k8) | 未校验 |
 | 面壁 MiniCPM 限免模型 | Token | MiniCPM-V-4.7 两款与 MiniCPM-OCR 两款限时免费 | 长期 | ★ | 可领 | [链接](https://platform.modelbest.ai/console/docs/models) | 2026-12-26 |
 | 顺德区算力体验券 | GPU | 个人 5000 万词元，一人公司/小微 1 亿，规上企业 4 亿 | 长期 | ★★★ | 可领 | [链接](https://sjysst.shunde.gov.cn/page/modelService/index.html) | 2026-12-26 |
 | WorkBuddy 国际版 Kimi K3.2 Flash 限免 | 会员 | 零积分使用（官方口径 Three days. Zero cost.） | 2026-12-26 | ★ | 即将过期 | [链接](https://x.com/WorkBuddy_AI/status/2135767755278410003) | 2026-12-26 |
@@ -66,7 +67,7 @@
 | Tinsel Alpha is now available in stealth for free on AI Gateway | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway) | 2026-12-26 |
 | raven-1 now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free) | 2026-12-26 |
 
-> 最近更新：2026-12-27　｜　共 51 条
+> 最近更新：2026-12-27　｜　共 52 条
 
 <!-- BENEFITS:END -->
 

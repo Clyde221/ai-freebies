@@ -331,6 +331,8 @@
       "name": "秒悟 Meoo 新用户积分",
       "category": "其他",
       "source_url": "https://www.aliyun.com/benefit/scene/meoo",
+      "claim_url": "https://www.aliyun.com/benefit/scene/meoo?userCode=8pwsu0k8",
+      "referral": true,
       "value": "个人版新用户 5,000 积分",
       "deadline": null,
       "difficulty": 2,

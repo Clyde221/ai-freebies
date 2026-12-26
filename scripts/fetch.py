@@ -16,7 +16,10 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data" / "benefits.json"
 SOURCES_FILE = ROOT / "sources.json"
 TIMEOUT = 20
-UA = "Mozilla/5.0 (compatible; ai-freebies-fetch/1.0)"
+UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
 
 KEYWORDS = [
     "free tier", "free plan", "free credits", "free trial", "for free", "free access",
@@ -39,7 +42,7 @@ EXCLUDE_PATTERNS = [
     for p in (
         r"credit facility", r"credit union", r"free[- ]form", r"free lunch",
         r"distortion-free", r"text-free", r"smoke-free", r"beta update",
-        r"model-free", r"free-floating",
+        r"model-free", r"free-floating", r"免费下载",
     )
 ]
 
@@ -54,7 +57,14 @@ MAX_PER_SOURCE = 15
 
 
 def fetch_rss(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": UA,
+            "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*",
+            "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
+        },
+    )
     with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
         return resp.read()
 

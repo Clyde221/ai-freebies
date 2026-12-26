@@ -21,5 +21,10 @@
   { "name": "量子位", "url": "https://www.qbitai.com/feed", "category": "Token" },
   { "name": "InfoQ 中文", "url": "https://www.infoq.cn/feed", "category": "其他" },
   { "name": "少数派", "url": "https://sspai.com/feed", "category": "其他" },
-  { "name": "Product Hunt Feed", "url": "https://www.producthunt.com/feed", "category": "其他" }
+  { "name": "Product Hunt Feed", "url": "https://www.producthunt.com/feed", "category": "其他" },
+  { "name": "IT之家", "url": "https://www.ithome.com/rss/", "category": "其他" },
+  { "name": "开源中国", "url": "https://www.oschina.net/news/rss", "category": "其他" },
+  { "name": "cnBeta", "url": "https://www.cnbeta.com.tw/backend.php", "category": "其他" },
+  { "name": "VentureBeat AI", "url": "https://venturebeat.com/category/ai/feed/", "category": "Token" },
+  { "name": "fal.ai Blog", "url": "https://blog.fal.ai/rss/", "category": "Token" }
 ]

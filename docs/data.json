@@ -460,6 +460,34 @@
       "last_verified_at": "2026-12-26T14:58:47+00:00"
     },
     {
+      "id": "tencent-free-trial-hall",
+      "name": "腾讯云云产品免费体验馆",
+      "category": "云服务器",
+      "source_url": "https://cloud.tencent.com/act/pro/free",
+      "value": "超 60 款云产品免费试用（企业 60+、个人 50+、会员专属 6 款），例如 CVM 蜂驰型 7 天、智能体开发平台体验版 1 个月、OrcaTerm 专业版 1 个月",
+      "deadline": null,
+      "difficulty": 2,
+      "status": "可领",
+      "note": "需注册并完成个人或企业实名认证，仅限产品新用户；部分商品每日限量，试用后续费有首单特惠；各产品试用时长与额度见试用卡片",
+      "added_at": "2026-12-27",
+      "last_verified_at": null
+    },
+    {
+      "id": "tencent-new-user-promo-zone",
+      "name": "腾讯云新用户上云福利专区（代金券与买赠）",
+      "category": "其他",
+      "source_url": "https://cloud.tencent.com/act/pro/cps_3",
+      "claim_url": "https://curl.qcloud.com/vX5gIrt8",
+      "referral": true,
+      "value": "服务器买 1 年送 3 个月、可领 3780 元代金券包、全线产品低至 0.7 折（付费特惠，不是免费额度）",
+      "deadline": null,
+      "difficulty": 3,
+      "status": "可领",
+      "note": "付费特惠类：需新用户实名认证后付费下单，代金券包与折扣门槛以页面活动规则为准；专区商品不支持退款",
+      "added_at": "2026-12-27",
+      "last_verified_at": null
+    },
+    {
       "id": "iflytek-astudio-new-user-points",
       "name": "讯飞 AStudio 新用户积分",
       "category": "其他",

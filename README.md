@@ -49,6 +49,8 @@
 | 智谱 GLM Coding Plan 体验卡 | 会员 | 未订阅用户免费领 7 天体验卡，含 2,000 体验积分 | 长期 | ★★ | 可领 | [链接](https://bigmodel.cn/activity/trial-card/M6Z9WYFYMJ) | 2026-12-26 |
 | 硅基流动免费模型与注册赠额 | Token | 多款模型标价 0 元可直接调用（如 Xing4.0-29B、Hunyuan-MT-7B、GLM-Z1-9B-0414）；新用户注册另赠额度，具体数额以注册页为准 | 长期 | ★★ | 可领 | [链接](https://siliconflow.cn/pricing) | 未校验 |
 | 秒悟 Meoo 新用户积分 | 其他 | 个人版新用户 5,000 积分 | 长期 | ★★ | 可领 | [链接](https://www.aliyun.com/benefit/scene/meoo) · [领取（含推荐）](https://www.aliyun.com/benefit/scene/meoo?userCode=8pwsu0k8) | 2026-12-26 |
+| 腾讯云云产品免费体验馆 | 云服务器 | 超 60 款云产品免费试用（企业 60+、个人 50+、会员专属 6 款），例如 CVM 蜂驰型 7 天、智能体开发平台体验版 1 个月、OrcaTerm 专业版 1 个月 | 长期 | ★★ | 可领 | [链接](https://cloud.tencent.com/act/pro/free) | 未校验 |
+| 腾讯云新用户上云福利专区（代金券与买赠） | 其他 | 服务器买 1 年送 3 个月、可领 3780 元代金券包、全线产品低至 0.7 折（付费特惠，不是免费额度） | 长期 | ★★★ | 可领 | [链接](https://cloud.tencent.com/act/pro/cps_3) · [领取（含推荐）](https://curl.qcloud.com/vX5gIrt8) | 未校验 |
 | 讯飞 AStudio 新用户积分 | 其他 | 下载登录客户端领 1,000 积分，3 个月有效 | 长期 | ★ | 可领 | [链接](https://agent.xfyun.cn/studio-guide/pricing) | 2026-12-26 |
 | 阿里云免费试用中心（新客） | 云服务器 | 170+ 款云产品可免费试用，每款独立试用、互不影响；具体额度与时长见各产品试用卡片 | 长期 | ★★ | 可领 | [链接](https://free.aliyun.com/) · [领取（含推荐）](https://free.aliyun.com/?userCode=8pwsu0k8) | 未校验 |
 | 面壁 MiniCPM 限免模型 | Token | MiniCPM-V-4.7 两款与 MiniCPM-OCR 两款限时免费 | 长期 | ★ | 可领 | [链接](https://platform.modelbest.ai/console/docs/models) | 2026-12-26 |
@@ -68,7 +70,7 @@
 | Tinsel Alpha is now available in stealth for free on AI Gateway | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway) | 2026-12-26 |
 | raven-1 now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free) | 2026-12-26 |
 
-> 最近更新：2026-12-27　｜　共 53 条
+> 最近更新：2026-12-27　｜　共 55 条
 
 <!-- BENEFITS:END -->
 

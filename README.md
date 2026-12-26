@@ -6,7 +6,7 @@
 - 数据：[`data/benefits.json`](data/benefits.json)
 - 网页看板：GitHub Pages（`docs/`）
 - 给 Agent 用：[`SKILL.md`](SKILL.md)
-- 监控源：[`sources.json`](sources.json)，当前 23 个官方 RSS（OpenAI、Google、DeepMind、NVIDIA、Cloudflare、AWS、Azure、Vercel、Hugging Face、Qwen、量子位等）
+- 监控源：[`sources.json`](sources.json)，当前 28 个 RSS（OpenAI、Google、DeepMind、NVIDIA、Cloudflare、AWS、Azure、Vercel、Hugging Face、Qwen、Product Hunt、IT之家、开源中国、量子位等）
 
 ## 看板
 

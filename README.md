@@ -68,10 +68,13 @@
 | Muse Ember 1.1 now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free) | 2026-12-27 |
 | QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free) | 2026-12-27 |
 | Tinsel Alpha is now available in stealth for free on AI Gateway | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway) | 2026-12-27 |
+| iPhone 17 Pro 京东 7159 元国补直降，AirPods 5 限时国补继续 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/177.htm) | 未校验 |
 | raven-1 now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free) | 2026-12-27 |
+| 比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/226.htm) | 未校验 |
+| 腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/181.htm) | 未校验 |
 | WorkBuddy 国际版 Kimi K3.2 Flash 限免 | 会员 | 零积分使用（官方口径 Three days. Zero cost.） | 2026-12-26 | ★ | 已过期 | [链接](https://x.com/WorkBuddy_AI/status/2135767755278410003) | 2026-12-27 |
 
-> 最近更新：2026-12-27　｜　共 56 条
+> 最近更新：2026-12-27　｜　共 59 条
 
 <!-- BENEFITS:END -->
 

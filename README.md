@@ -14,69 +14,71 @@
 
 | 福利 | 分类 | 额度 / 时长 | 截止 | 难度 | 状态 | 来源 / 领取 | 校验 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Lightchain Builders 免费 API 额度 | Token | 1,000 LCAI 免费额度，优秀项目共享 5,500 美元奖金池 | 2027-01-30 | ★★★ | 可领 | [链接](https://blog.lightchain.ai/blog-details/build-with-lightchain-free-api-credits-to-build-open-ai-tools) | 2026-12-27 |
-| WorkBuddy 国际版 Hy4.1 Flash 限时免费 | 会员 | 限时免费使用，官方口径 Free until Jan 31, 2027 | 2027-01-31 | ★ | 可领 | [链接](https://x.com/WorkBuddy_AI/status/2136006847828201710) | 2026-12-27 |
-| Claude SMB Workshop（Denver 场） | 会员 | 免费参加，含 1 个月 Claude Max | 2027-02-04 | ★★★ | 可领 | [链接](https://anthropic.swoogo.com/claude-smb-workshop-denver/rta) | 2026-12-27 |
-| ADC × CapCut AI 创作赛 | 其他 | 可申请 CapCut AI credits，总奖金 36,000 美元 | 2027-02-20 | ★★★ | 可领 | [链接](https://www.oneclub.org/press/-adc106-capcutai-launch) | 2026-12-27 |
-| 阿里云学生模型抵扣金 300 元 | 其他 | 在读学生认证后领 300 元模型抵扣金，领后 1 年有效 | 2027-03-31 | ★★ | 可领 | [链接](https://help.aliyun.com/en/model-studio/introduction-to-yungongkaiwu) · [领取（含推荐）](https://university.aliyun.com/?userCode=8pwsu0k8) | 2026-12-27 |
-| ChatGPT for Teachers 教师免费 | 会员 | 美国 K-12 教育工作者免费工作区，含 GPT-5.1 Auto 不限消息 | 2028-06-30 | ★★★ | 可领 | [链接](https://openai.com/index/chatgpt-for-teachers/) | 2026-12-27 |
-| Claude for Teachers 教师免费 | 会员 | 美国 K-12 教育工作者免费使用 premium Claude 功能 | 2028-07-30 | ★★★ | 可领 | [链接](https://claude.com/solutions/teachers) | 2026-12-27 |
-| Agenta 注册积分 | Token | 注册送 500 bonus credits，另有每日 75 免费 credits | 长期 | ★ | 可领 | [链接](https://agenta.ai/pricing) | 2026-12-27 |
-| Agnes AI 指定模型限免 | Token | agnes-3.0-flash、image-2.x-flash、video-2.5-flash 720P 默认 0 元 | 长期 | ★ | 可领 | [链接](https://agnes-ai.com/en/docs/pricing) | 2026-12-27 |
-| Cloudflare Workers AI 免费额度 | GPU | 每日免费神经元额度，超出按量计费 | 长期 | ★ | 可领 | [链接](https://developers.cloudflare.com/workers-ai/platform/pricing/) | 2026-12-27 |
-| Cloudflare Workers 免费套餐 | 云服务器 | 每日免费请求额度，含 KV、D1、R2 免费容量 | 长期 | ★ | 可领 | [链接](https://developers.cloudflare.com/workers/platform/pricing/) | 2026-12-27 |
-| GitHub Models 免费调用额度 | Token | 免费速率限制内可调用多种模型，适合原型验证 | 长期 | ★ | 可领 | [链接](https://docs.github.com/en/github-models) | 2026-12-27 |
-| Google AI Pro 学生免费 12 个月 | 会员 | 美国高校学生 12 个月 Google AI Pro 试用 0 元 | 长期 | ★★★ | 可领 | [链接](https://support.google.com/googleone/answer/17422238) | 2026-12-27 |
-| Google AI Studio / Gemini API 免费层 | Token | 免费层按模型提供每日请求额度，无需绑卡 | 长期 | ★ | 可领 | [链接](https://ai.google.dev/gemini-api/docs/pricing) | 2026-12-27 |
-| Google Colab 免费 GPU 时长 | GPU | 免费 T4 等 GPU 时长，按账号动态配额 | 长期 | ★ | 可领 | [链接](https://colab.research.google.com/) | 2026-12-27 |
-| MOSS-MOVA-1.1 视频生成限时 0 积分 | 其他 | 音画同步视频生成 4–15 秒、480p/768p，0 credits | 长期 | ★★ | 可领 | [链接](https://platform.moss.cn/en/docs/models/moss-mova-1.1) | 2026-12-27 |
-| OpenAI Codex 学生 100 美元额度 | Token | 2,500 credits（等值 100 美元）用于 Codex，发放后 12 个月有效 | 长期 | ★★★ | 可领 | [链接](https://help.openai.com/en/articles/20001147-codex-credits-for-students-terms-of-service) | 2026-12-27 |
-| OpenCode 限时免费模型 | 会员 | 11 款模型限时 Free（含 Hy4.1 flash、DeepSeek V4.1 Flash） | 长期 | ★ | 可领 | [链接](https://opencode.ai/docs/console/models) | 2026-12-27 |
-| OpenRouter Inworld 免费模型 | 其他 | Realtime STT-1.5、TTS-2 Flash、TTS-2 三个 free 版 $0 | 长期 | ★ | 可领 | [链接](https://openrouter.ai/inworld) | 2026-12-27 |
-| PhanthyWork 免费套餐 | 其他 | 每 30 天发放 3,000 积分，另有每日签到 300 | 长期 | ★★ | 可领 | [链接](https://code.phanthy.com/work/activities) | 2026-12-27 |
-| Qoder CN 新人试用 | 会员 | 新用户 2 周 Pro 试用 + 300 Credits | 长期 | ★ | 可领 | [链接](https://www.qoder.cn/activities) | 2026-12-27 |
-| SoMark OXR 免费文档解析 | 其他 | 免费解析 API，无需注册或 Key，排队处理 | 长期 | ★ | 可领 | [链接](https://github.com/SoMarkAI/OXR) | 2026-12-27 |
-| ZCode 新用户体验 | 会员 | 5 天每天 800 万 Token（GLM-5.4 300 万 + GLM-5.3-Flash 500 万） | 长期 | ★ | 可领 | [链接](https://code.z.ai/cn/docs/configuration) | 2026-12-27 |
-| Zed Pro 14 天试用 | 会员 | Pro 14 天免费试用，含 5 美元 GPT-6 Luna 用量 | 长期 | ★ | 可领 | [链接](https://zed.dev/pricing) | 2026-12-27 |
-| 七牛 Nemotron 3 Ultra 免费版 | Token | Nemotron 3 Ultra 550B 免费版本，100 万上下文 | 长期 | ★★ | 可领 | [链接](https://www.qiniu.com/ai/models) | 2026-12-27 |
-| 云知声 U2-Decision 限免 | Token | 输入/缓存/输出均 0 元，100 RPM | 长期 | ★★ | 可领 | [链接](https://maas.unisound.com/model-hub/u2-decision) | 2026-12-27 |
-| 优刻得星图新客算力金 | 云服务器 | 新客注册并实名领 25 元星力卡 | 长期 | ★★ | 可领 | [链接](https://www.ucloud.cn/site/active/astraflow-credit) | 2026-12-27 |
-| 千问办公桌面端激活礼 | 会员 | 首次激活桌面端：基础版会员 30 天，或 500 积分（二选一） | 长期 | ★ | 可领 | [链接](https://docs.qwenwork.cn/activity/desktop-activation-benefit) | 2026-12-27 |
-| 哔哩哔哩 Index-Translate 免费翻译 API | 其他 | 免费公网翻译 API，150 种语言与图片翻译，无需注册 | 长期 | ★ | 可领 | [链接](https://github.com/BestLanguage/Index-Translate) | 2026-12-27 |
+| Lightchain Builders 免费 API 额度 | Token | 1,000 LCAI 免费额度，优秀项目共享 5,500 美元奖金池 | 2027-01-30 | ★★★ | 可领 | [链接](https://blog.lightchain.ai/blog-details/build-with-lightchain-free-api-credits-to-build-open-ai-tools) | 2026-12-28 |
+| WorkBuddy 国际版 Hy4.1 Flash 限时免费 | 会员 | 限时免费使用，官方口径 Free until Jan 31, 2027 | 2027-01-31 | ★ | 可领 | [链接](https://x.com/WorkBuddy_AI/status/2136006847828201710) | 2026-12-28 |
+| Claude SMB Workshop（Denver 场） | 会员 | 免费参加，含 1 个月 Claude Max | 2027-02-04 | ★★★ | 可领 | [链接](https://anthropic.swoogo.com/claude-smb-workshop-denver/rta) | 2026-12-28 |
+| ADC × CapCut AI 创作赛 | 其他 | 可申请 CapCut AI credits，总奖金 36,000 美元 | 2027-02-20 | ★★★ | 可领 | [链接](https://www.oneclub.org/press/-adc106-capcutai-launch) | 2026-12-28 |
+| 阿里云学生模型抵扣金 300 元 | 其他 | 在读学生认证后领 300 元模型抵扣金，领后 1 年有效 | 2027-03-31 | ★★ | 可领 | [链接](https://help.aliyun.com/en/model-studio/introduction-to-yungongkaiwu) · [领取（含推荐）](https://university.aliyun.com/?userCode=8pwsu0k8) | 2026-12-28 |
+| ChatGPT for Teachers 教师免费 | 会员 | 美国 K-12 教育工作者免费工作区，含 GPT-5.1 Auto 不限消息 | 2028-06-30 | ★★★ | 可领 | [链接](https://openai.com/index/chatgpt-for-teachers/) | 2026-12-28 |
+| Claude for Teachers 教师免费 | 会员 | 美国 K-12 教育工作者免费使用 premium Claude 功能 | 2028-07-30 | ★★★ | 可领 | [链接](https://claude.com/solutions/teachers) | 2026-12-28 |
+| Agenta 注册积分 | Token | 注册送 500 bonus credits，另有每日 75 免费 credits | 长期 | ★ | 可领 | [链接](https://agenta.ai/pricing) | 2026-12-28 |
+| Agnes AI 指定模型限免 | Token | agnes-3.0-flash、image-2.x-flash、video-2.5-flash 720P 默认 0 元 | 长期 | ★ | 可领 | [链接](https://agnes-ai.com/en/docs/pricing) | 2026-12-28 |
+| Cloudflare Workers AI 免费额度 | GPU | 每日免费神经元额度，超出按量计费 | 长期 | ★ | 可领 | [链接](https://developers.cloudflare.com/workers-ai/platform/pricing/) | 2026-12-28 |
+| Cloudflare Workers 免费套餐 | 云服务器 | 每日免费请求额度，含 KV、D1、R2 免费容量 | 长期 | ★ | 可领 | [链接](https://developers.cloudflare.com/workers/platform/pricing/) | 2026-12-28 |
+| GitHub Models 免费调用额度 | Token | 免费速率限制内可调用多种模型，适合原型验证 | 长期 | ★ | 可领 | [链接](https://docs.github.com/en/github-models) | 2026-12-28 |
+| Google AI Pro 学生免费 12 个月 | 会员 | 美国高校学生 12 个月 Google AI Pro 试用 0 元 | 长期 | ★★★ | 可领 | [链接](https://support.google.com/googleone/answer/17422238) | 2026-12-28 |
+| Google AI Studio / Gemini API 免费层 | Token | 免费层按模型提供每日请求额度，无需绑卡 | 长期 | ★ | 可领 | [链接](https://ai.google.dev/gemini-api/docs/pricing) | 2026-12-28 |
+| Google Colab 免费 GPU 时长 | GPU | 免费 T4 等 GPU 时长，按账号动态配额 | 长期 | ★ | 可领 | [链接](https://colab.research.google.com/) | 2026-12-28 |
+| MOSS-MOVA-1.1 视频生成限时 0 积分 | 其他 | 音画同步视频生成 4–15 秒、480p/768p，0 credits | 长期 | ★★ | 可领 | [链接](https://platform.moss.cn/en/docs/models/moss-mova-1.1) | 2026-12-28 |
+| OpenAI Codex 学生 100 美元额度 | Token | 2,500 credits（等值 100 美元）用于 Codex，发放后 12 个月有效 | 长期 | ★★★ | 可领 | [链接](https://help.openai.com/en/articles/20001147-codex-credits-for-students-terms-of-service) | 2026-12-28 |
+| OpenCode 限时免费模型 | 会员 | 11 款模型限时 Free（含 Hy4.1 flash、DeepSeek V4.1 Flash） | 长期 | ★ | 可领 | [链接](https://opencode.ai/docs/console/models) | 2026-12-28 |
+| OpenRouter Inworld 免费模型 | 其他 | Realtime STT-1.5、TTS-2 Flash、TTS-2 三个 free 版 $0 | 长期 | ★ | 可领 | [链接](https://openrouter.ai/inworld) | 2026-12-28 |
+| PhanthyWork 免费套餐 | 其他 | 每 30 天发放 3,000 积分，另有每日签到 300 | 长期 | ★★ | 可领 | [链接](https://code.phanthy.com/work/activities) | 2026-12-28 |
+| Qoder CN 新人试用 | 会员 | 新用户 2 周 Pro 试用 + 300 Credits | 长期 | ★ | 可领 | [链接](https://www.qoder.cn/activities) | 2026-12-28 |
+| SoMark OXR 免费文档解析 | 其他 | 免费解析 API，无需注册或 Key，排队处理 | 长期 | ★ | 可领 | [链接](https://github.com/SoMarkAI/OXR) | 2026-12-28 |
+| ZCode 新用户体验 | 会员 | 5 天每天 800 万 Token（GLM-5.4 300 万 + GLM-5.3-Flash 500 万） | 长期 | ★ | 可领 | [链接](https://code.z.ai/cn/docs/configuration) | 2026-12-28 |
+| Zed Pro 14 天试用 | 会员 | Pro 14 天免费试用，含 5 美元 GPT-6 Luna 用量 | 长期 | ★ | 可领 | [链接](https://zed.dev/pricing) | 2026-12-28 |
+| 七牛 Nemotron 3 Ultra 免费版 | Token | Nemotron 3 Ultra 550B 免费版本，100 万上下文 | 长期 | ★★ | 可领 | [链接](https://www.qiniu.com/ai/models) | 2026-12-28 |
+| 云知声 U2-Decision 限免 | Token | 输入/缓存/输出均 0 元，100 RPM | 长期 | ★★ | 可领 | [链接](https://maas.unisound.com/model-hub/u2-decision) | 2026-12-28 |
+| 优刻得星图新客算力金 | 云服务器 | 新客注册并实名领 25 元星力卡 | 长期 | ★★ | 可领 | [链接](https://www.ucloud.cn/site/active/astraflow-credit) | 2026-12-28 |
+| 千问办公桌面端激活礼 | 会员 | 首次激活桌面端：基础版会员 30 天，或 500 积分（二选一） | 长期 | ★ | 可领 | [链接](https://docs.qwenwork.cn/activity/desktop-activation-benefit) | 2026-12-28 |
+| 哔哩哔哩 Index-Translate 免费翻译 API | 其他 | 免费公网翻译 API，150 种语言与图片翻译，无需注册 | 长期 | ★ | 可领 | [链接](https://github.com/BestLanguage/Index-Translate) | 2026-12-28 |
 | 商汤小浣熊新用户积分 | 其他 | 最高 9,000 积分：邀请注册 3,000 + 桌面端首登 3,000 + 移动端首登 3,000 | 长期 | ★★ | 可领 | [链接](https://xiaohuanxiong.com/en/events/tasks) | 2026-12-25 |
-| 小米 MiMo V2.5 语音合成限免 | 其他 | 三款 TTS 模型限时免费，每款 100 RPM | 长期 | ★★ | 可领 | [链接](https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go) | 2026-12-27 |
-| 小红书 dots3-note Preview 免费 | Token | 当前免费体验不收费，60 RPM、512K 上下文 | 长期 | ★★ | 可领 | [链接](https://dots.ai/platform/docs) | 2026-12-27 |
-| 智谱 GLM Coding Plan 体验卡 | 会员 | 未订阅用户免费领 7 天体验卡，含 2,000 体验积分 | 长期 | ★★ | 可领 | [链接](https://bigmodel.cn/activity/trial-card/M6Z9WYFYMJ) | 2026-12-27 |
-| 硅基流动免费模型与注册赠额 | Token | 多款模型标价 0 元可直接调用（如 Xing4.0-29B、Hunyuan-MT-7B、GLM-Z1-9B-0414）；新用户注册另赠额度，具体数额以注册页为准 | 长期 | ★★ | 可领 | [链接](https://siliconflow.cn/pricing) · [领取（含推荐）](https://cloud.siliconflow.cn/i/MSeMasG1) | 2026-12-27 |
-| 秒悟 Meoo 新用户积分 | 其他 | 个人版新用户 5,000 积分 | 长期 | ★★ | 可领 | [链接](https://www.aliyun.com/benefit/scene/meoo) · [领取（含推荐）](https://www.aliyun.com/benefit/scene/meoo?userCode=8pwsu0k8) | 2026-12-27 |
-| 腾讯云云产品免费体验馆 | 云服务器 | 超 60 款云产品免费试用（企业 60+、个人 50+、会员专属 6 款），例如 CVM 蜂驰型 7 天、智能体开发平台体验版 1 个月、OrcaTerm 专业版 1 个月 | 长期 | ★★ | 可领 | [链接](https://cloud.tencent.com/act/pro/free) | 2026-12-27 |
-| 腾讯云新用户上云福利专区（代金券与买赠） | 其他 | 服务器买 1 年送 3 个月、可领 3780 元代金券包、全线产品低至 0.7 折（付费特惠，不是免费额度） | 长期 | ★★★ | 可领 | [链接](https://cloud.tencent.com/act/pro/cps_3) · [领取（含推荐）](https://curl.qcloud.com/vX5gIrt8) | 2026-12-27 |
-| 讯飞 AStudio 新用户积分 | 其他 | 下载登录客户端领 1,000 积分，3 个月有效 | 长期 | ★ | 可领 | [链接](https://agent.xfyun.cn/studio-guide/pricing) | 2026-12-27 |
-| 阿里云免费试用中心（新客） | 云服务器 | 170+ 款云产品可免费试用，每款独立试用、互不影响；具体额度与时长见各产品试用卡片 | 长期 | ★★ | 可领 | [链接](https://free.aliyun.com/) · [领取（含推荐）](https://free.aliyun.com/?userCode=8pwsu0k8) | 2026-12-27 |
-| 面壁 MiniCPM 限免模型 | Token | MiniCPM-V-4.7 两款与 MiniCPM-OCR 两款限时免费 | 长期 | ★ | 可领 | [链接](https://platform.modelbest.ai/console/docs/models) | 2026-12-27 |
-| 顺德区算力体验券 | GPU | 个人 5000 万词元，一人公司/小微 1 亿，规上企业 4 亿 | 长期 | ★★★ | 可领 | [链接](https://sjysst.shunde.gov.cn/page/modelService/index.html) | 2026-12-27 |
-| SCNet 新客免费 Token | Token | 新用户注册领 1000 万 Token | 2026-12-31 | ★★ | 即将过期 | [链接](https://www.scnet.cn/home/subject/maas/index.html) | 2026-12-27 |
-| ScaleDown 12 月限免模型 | Token | 五款专用模型 12 月免费，另有 50M tokens 起步额度 | 2026-12-31 | ★ | 即将过期 | [链接](https://docs.scaledown.ai/introduction) | 2026-12-27 |
-| 七牛 Conatus 每日免费 Token | Token | 实名每日 1 亿 Token；单笔充值超 100 元后每日 10 亿 | 2026-12-31 | ★★ | 即将过期 | [链接](https://www.qiniu.com/ai/free-models/conatus-2026) | 2026-12-27 |
-| 华为云码道新用户积分 | 其他 | 新用户注册 300 积分，发放后 30 天有效 | 2026-12-31 | ★★ | 即将过期 | [链接](https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html) | 2026-12-27 |
-| 微信小程序成长计划二期 | Token | 10 亿 Token + 10 万张 AI 生图，资源包 6 个月有效 | 2026-12-31 | ★★★ | 即将过期 | [链接](https://docs.cloudbase.net/en/ai/ai-inspire-plan) | 2026-12-27 |
-| 腾讯 TokenHub 新人体验包 | Token | 各语言与多模态理解模型各 100 万 Token，有效期 1 年 | 2026-12-31 | ★★ | 即将过期 | [链接](https://cloud.tencent.com/document/product/1823/130053) | 2026-12-27 |
-| 腾讯混元生 3D 新人积分 | 其他 | Hy3D 每模型 500 积分，其余每模型 100 积分，领后 1 年有效 | 2026-12-31 | ★★ | 即将过期 | [链接](https://cloud.tencent.com/document/product/1823/130053) | 2026-12-27 |
-| Epic 喜加一：《纪念碑谷 3》游戏免费领取 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/266.htm) | 未校验 |
-| Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/047/992.htm) | 2026-12-27 |
-| Improving GPT‑5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users | Token | 待核实 | 长期 | ★★ | 待验证 | [链接](https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt) | 2026-12-27 |
-| Introducing Together Storage Accelerator: fast, free data caching for your GPU cluster | Token | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.together.ai/blog/introducing-together-storage-accelerator) | 2026-12-27 |
-| Muse Ember 1.1 now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free) | 2026-12-27 |
-| QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free) | 2026-12-27 |
-| Tinsel Alpha is now available in stealth for free on AI Gateway | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway) | 2026-12-27 |
-| X长文章功能向所有用户开放 但免费用户无缘收益分成 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1592810.htm) | 未校验 |
-| iPhone 17 Pro 京东 7159 元国补直降，AirPods 5 限时国补继续 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/177.htm) | 2026-12-27 |
-| raven-1 now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free) | 2026-12-27 |
-| 比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/226.htm) | 2026-12-27 |
-| 腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/181.htm) | 2026-12-27 |
-| WorkBuddy 国际版 Kimi K3.2 Flash 限免 | 会员 | 零积分使用（官方口径 Three days. Zero cost.） | 2026-12-26 | ★ | 已过期 | [链接](https://x.com/WorkBuddy_AI/status/2135767755278410003) | 2026-12-27 |
+| 小米 MiMo V2.5 语音合成限免 | 其他 | 三款 TTS 模型限时免费，每款 100 RPM | 长期 | ★★ | 可领 | [链接](https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go) | 2026-12-28 |
+| 小红书 dots3-note Preview 免费 | Token | 当前免费体验不收费，60 RPM、512K 上下文 | 长期 | ★★ | 可领 | [链接](https://dots.ai/platform/docs) | 2026-12-28 |
+| 智谱 GLM Coding Plan 体验卡 | 会员 | 未订阅用户免费领 7 天体验卡，含 2,000 体验积分 | 长期 | ★★ | 可领 | [链接](https://bigmodel.cn/activity/trial-card/M6Z9WYFYMJ) | 2026-12-28 |
+| 硅基流动免费模型与注册赠额 | Token | 多款模型标价 0 元可直接调用（如 Xing4.0-29B、Hunyuan-MT-7B、GLM-Z1-9B-0414）；新用户注册另赠额度，具体数额以注册页为准 | 长期 | ★★ | 可领 | [链接](https://siliconflow.cn/pricing) · [领取（含推荐）](https://cloud.siliconflow.cn/i/MSeMasG1) | 2026-12-28 |
+| 秒悟 Meoo 新用户积分 | 其他 | 个人版新用户 5,000 积分 | 长期 | ★★ | 可领 | [链接](https://www.aliyun.com/benefit/scene/meoo) · [领取（含推荐）](https://www.aliyun.com/benefit/scene/meoo?userCode=8pwsu0k8) | 2026-12-28 |
+| 腾讯云云产品免费体验馆 | 云服务器 | 超 60 款云产品免费试用（企业 60+、个人 50+、会员专属 6 款），例如 CVM 蜂驰型 7 天、智能体开发平台体验版 1 个月、OrcaTerm 专业版 1 个月 | 长期 | ★★ | 可领 | [链接](https://cloud.tencent.com/act/pro/free) | 2026-12-28 |
+| 腾讯云新用户上云福利专区（代金券与买赠） | 其他 | 服务器买 1 年送 3 个月、可领 3780 元代金券包、全线产品低至 0.7 折（付费特惠，不是免费额度） | 长期 | ★★★ | 可领 | [链接](https://cloud.tencent.com/act/pro/cps_3) · [领取（含推荐）](https://curl.qcloud.com/vX5gIrt8) | 2026-12-28 |
+| 讯飞 AStudio 新用户积分 | 其他 | 下载登录客户端领 1,000 积分，3 个月有效 | 长期 | ★ | 可领 | [链接](https://agent.xfyun.cn/studio-guide/pricing) | 2026-12-28 |
+| 阿里云免费试用中心（新客） | 云服务器 | 170+ 款云产品可免费试用，每款独立试用、互不影响；具体额度与时长见各产品试用卡片 | 长期 | ★★ | 可领 | [链接](https://free.aliyun.com/) · [领取（含推荐）](https://free.aliyun.com/?userCode=8pwsu0k8) | 2026-12-28 |
+| 面壁 MiniCPM 限免模型 | Token | MiniCPM-V-4.7 两款与 MiniCPM-OCR 两款限时免费 | 长期 | ★ | 可领 | [链接](https://platform.modelbest.ai/console/docs/models) | 2026-12-28 |
+| 顺德区算力体验券 | GPU | 个人 5000 万词元，一人公司/小微 1 亿，规上企业 4 亿 | 长期 | ★★★ | 可领 | [链接](https://sjysst.shunde.gov.cn/page/modelService/index.html) | 2026-12-28 |
+| SCNet 新客免费 Token | Token | 新用户注册领 1000 万 Token | 2026-12-31 | ★★ | 即将过期 | [链接](https://www.scnet.cn/home/subject/maas/index.html) | 2026-12-28 |
+| ScaleDown 12 月限免模型 | Token | 五款专用模型 12 月免费，另有 50M tokens 起步额度 | 2026-12-31 | ★ | 即将过期 | [链接](https://docs.scaledown.ai/introduction) | 2026-12-28 |
+| 七牛 Conatus 每日免费 Token | Token | 实名每日 1 亿 Token；单笔充值超 100 元后每日 10 亿 | 2026-12-31 | ★★ | 即将过期 | [链接](https://www.qiniu.com/ai/free-models/conatus-2026) | 2026-12-28 |
+| 华为云码道新用户积分 | 其他 | 新用户注册 300 积分，发放后 30 天有效 | 2026-12-31 | ★★ | 即将过期 | [链接](https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html) | 2026-12-28 |
+| 微信小程序成长计划二期 | Token | 10 亿 Token + 10 万张 AI 生图，资源包 6 个月有效 | 2026-12-31 | ★★★ | 即将过期 | [链接](https://docs.cloudbase.net/en/ai/ai-inspire-plan) | 2026-12-28 |
+| 腾讯 TokenHub 新人体验包 | Token | 各语言与多模态理解模型各 100 万 Token，有效期 1 年 | 2026-12-31 | ★★ | 即将过期 | [链接](https://cloud.tencent.com/document/product/1823/130053) | 2026-12-28 |
+| 腾讯混元生 3D 新人积分 | 其他 | Hy3D 每模型 500 积分，其余每模型 100 积分，领后 1 年有效 | 2026-12-31 | ★★ | 即将过期 | [链接](https://cloud.tencent.com/document/product/1823/130053) | 2026-12-28 |
+| Epic 喜加一：《纪念碑谷 3》游戏免费领取 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/266.htm) | 2026-12-28 |
+| Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/047/992.htm) | 2026-12-28 |
+| Google反重力现已支持将应用部署到GCP 符合条件的用户可免费上线10个应用 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1592826.htm) | 未校验 |
+| Improving GPT‑5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users | Token | 待核实 | 长期 | ★★ | 待验证 | [链接](https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt) | 2026-12-28 |
+| Introducing Together Storage Accelerator: fast, free data caching for your GPU cluster | Token | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.together.ai/blog/introducing-together-storage-accelerator) | 2026-12-28 |
+| Muse Ember 1.1 now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free) | 2026-12-28 |
+| QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free) | 2026-12-28 |
+| Tinsel Alpha is now available in stealth for free on AI Gateway | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway) | 2026-12-28 |
+| X长文章功能向所有用户开放 但免费用户无缘收益分成 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1592810.htm) | 2026-12-28 |
+| iPhone 17 Pro 京东 7159 元国补直降，AirPods 5 限时国补继续 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/177.htm) | 2026-12-28 |
+| raven-1 now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free) | 2026-12-28 |
+| 比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/226.htm) | 2026-12-28 |
+| 腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/181.htm) | 2026-12-28 |
+| 苹果日本新年促销推出达摩造型AirTag保护套盲盒 同时加码赠送11.5万枚限定AirTag | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1592834.htm) | 未校验 |
+| WorkBuddy 国际版 Kimi K3.2 Flash 限免 | 会员 | 零积分使用（官方口径 Three days. Zero cost.） | 2026-12-26 | ★ | 已过期 | [链接](https://x.com/WorkBuddy_AI/status/2135767755278410003) | 2026-12-28 |
 
-> 最近更新：2026-12-27　｜　共 61 条
+> 最近更新：2026-12-28　｜　共 63 条
 
 <!-- BENEFITS:END -->
 

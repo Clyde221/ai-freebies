@@ -63,19 +63,21 @@
 | 腾讯 TokenHub 新人体验包 | Token | 各语言与多模态理解模型各 100 万 Token，有效期 1 年 | 2026-12-31 | ★★ | 即将过期 | [链接](https://cloud.tencent.com/document/product/1823/130053) | 2026-12-29 |
 | 腾讯混元生 3D 新人积分 | 其他 | Hy3D 每模型 500 积分，其余每模型 100 积分，领后 1 年有效 | 2026-12-31 | ★★ | 即将过期 | [链接](https://cloud.tencent.com/document/product/1823/130053) | 2026-12-29 |
 | Epic 喜加一：《纪念碑谷 3》游戏免费领取 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/266.htm) | 2026-12-29 |
-| Epic 喜加一：原价 198 元《异形：隔离》游戏免费领取 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/811.htm) | 未校验 |
+| Epic 喜加一：原价 198 元《异形：隔离》游戏免费领取 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/811.htm) | 2026-12-29 |
 | Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/047/992.htm) | 2026-12-29 |
 | Google反重力现已支持将应用部署到GCP 符合条件的用户可免费上线10个应用 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1592826.htm) | 2026-12-29 |
 | Improving GPT‑5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users | Token | 待核实 | 长期 | ★★ | 待验证 | [链接](https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt) | 2026-12-29 |
 | Introducing Together Storage Accelerator: fast, free data caching for your GPU cluster | Token | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.together.ai/blog/introducing-together-storage-accelerator) | 2026-12-29 |
 | Muse Ember 1.1 now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free) | 2026-12-29 |
 | OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/782.htm) | 2026-12-29 |
+| OpenAI计划明年出售自研芯片：广告收入目标覆盖免费用户成本 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1593026.htm) | 未校验 |
 | QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free) | 2026-12-29 |
+| RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！ | Token | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.qbitai.com/2026/12/519999.html) | 未校验 |
 | Tinsel Alpha is now available in stealth for free on AI Gateway | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway) | 2026-12-29 |
 | X长文章功能向所有用户开放 但免费用户无缘收益分成 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1592810.htm) | 2026-12-29 |
 | iPhone 17 Pro 京东 7159 元国补直降，AirPods 5 限时国补继续 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/177.htm) | 2026-12-29 |
 | raven-1 now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free) | 2026-12-29 |
-| 免费工具WinPOPBit让Windows 11在23年前的老处理器上运行 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1592986.htm) | 未校验 |
+| 免费工具WinPOPBit让Windows 11在23年前的老处理器上运行 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1592986.htm) | 2026-12-29 |
 | 曾承诺“买断无订阅”：Rabbit R1 取消所有免费 AI 功能，年费超硬件原价 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/713.htm) | 2026-12-29 |
 | 比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/226.htm) | 2026-12-29 |
 | 漫威宣布推出全新《浩克》漫画 创刊号将于2027年5月1日免费发行 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/comic/1592930.htm) | 2026-12-29 |
@@ -83,7 +85,7 @@
 | 苹果日本新年促销推出达摩造型AirTag保护套盲盒 同时加码赠送11.5万枚限定AirTag | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1592834.htm) | 2026-12-29 |
 | WorkBuddy 国际版 Kimi K3.2 Flash 限免 | 会员 | 零积分使用（官方口径 Three days. Zero cost.） | 2026-12-26 | ★ | 已过期 | [链接](https://x.com/WorkBuddy_AI/status/2135767755278410003) | 2026-12-29 |
 
-> 最近更新：2026-12-29　｜　共 68 条
+> 最近更新：2026-12-29　｜　共 70 条
 
 <!-- BENEFITS:END -->
 

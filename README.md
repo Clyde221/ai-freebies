@@ -43,7 +43,7 @@
 | 优刻得星图新客算力金 | 云服务器 | 新客注册并实名领 25 元星力卡 | 长期 | ★★ | 可领 | [链接](https://www.ucloud.cn/site/active/astraflow-credit) | 2026-12-30 |
 | 千问办公桌面端激活礼 | 会员 | 首次激活桌面端：基础版会员 30 天，或 500 积分（二选一） | 长期 | ★ | 可领 | [链接](https://docs.qwenwork.cn/activity/desktop-activation-benefit) | 2026-12-30 |
 | 哔哩哔哩 Index-Translate 免费翻译 API | 其他 | 免费公网翻译 API，150 种语言与图片翻译，无需注册 | 长期 | ★ | 可领 | [链接](https://github.com/BestLanguage/Index-Translate) | 2026-12-30 |
-| 商汤小浣熊新用户积分 | 其他 | 最高 9,000 积分：邀请注册 3,000 + 桌面端首登 3,000 + 移动端首登 3,000 | 长期 | ★★ | 可领 | [链接](https://xiaohuanxiong.com/en/events/tasks) | 2026-12-25 |
+| 商汤小浣熊新用户积分 | 其他 | 最高 9,000 积分：邀请注册 3,000 + 桌面端首登 3,000 + 移动端首登 3,000 | 长期 | ★★ | 可领 | [链接](https://xiaohuanxiong.com/en/events/tasks) | 2026-12-30 |
 | 小米 MiMo V2.5 语音合成限免 | 其他 | 三款 TTS 模型限时免费，每款 100 RPM | 长期 | ★★ | 可领 | [链接](https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go) | 2026-12-30 |
 | 小红书 dots3-note Preview 免费 | Token | 当前免费体验不收费，60 RPM、512K 上下文 | 长期 | ★★ | 可领 | [链接](https://dots.ai/platform/docs) | 2026-12-30 |
 | 智谱 GLM Coding Plan 体验卡 | 会员 | 未订阅用户免费领 7 天体验卡，含 2,000 体验积分 | 长期 | ★★ | 可领 | [链接](https://bigmodel.cn/activity/trial-card/M6Z9WYFYMJ) | 2026-12-30 |
@@ -71,6 +71,7 @@
 | Google反重力现已支持将应用部署到GCP 符合条件的用户可免费上线10个应用 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1592826.htm) | 2026-12-30 |
 | Improving GPT‑5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users | Token | 待核实 | 长期 | ★★ | 待验证 | [链接](https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt) | 2026-12-30 |
 | Introducing Together Storage Accelerator: fast, free data caching for your GPU cluster | Token | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.together.ai/blog/introducing-together-storage-accelerator) | 2026-12-30 |
+| JimuReport 积木报表 2.6.0：四项功能免费开放，复杂报表从取数到打印更顺手 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.oschina.net/news/504647) | 未校验 |
 | Muse Ember 1.1 now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free) | 2026-12-30 |
 | OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/782.htm) | 2026-12-30 |
 | OpenAI计划明年出售自研芯片：广告收入目标覆盖免费用户成本 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1593026.htm) | 2026-12-30 |
@@ -81,17 +82,21 @@
 | X长文章功能向所有用户开放 但免费用户无缘收益分成 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1592810.htm) | 2026-12-30 |
 | iPhone 17 Pro 京东 7159 元国补直降，AirPods 5 限时国补继续 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/177.htm) | 2026-12-30 |
 | raven-1 now available on AI Gateway for free | 云服务器 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free) | 2026-12-30 |
+| 京东上线 2026 年国补倒计时“这次真没了”，部分地区已无手机补贴领取入口 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/049/951.htm) | 未校验 |
 | 免费工具WinPOPBit让Windows 11在23年前的老处理器上运行 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1592986.htm) | 2026-12-30 |
+| 小米澎湃 OS 4 Beta 第二期明年 1 月 4 日结束内测招募，涵盖小米 18 系列、REDMI K100 等机型 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/049/970.htm) | 未校验 |
 | 曾承诺“买断无订阅”：Rabbit R1 取消所有免费 AI 功能，年费超硬件原价 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/713.htm) | 2026-12-30 |
-| 格力推出家用冰箱十年免费包修服务：若发生非人为质量问题，官方免费上门维修 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/049/460.htm) | 未校验 |
+| 格力推出家用冰箱十年免费包修服务：若发生非人为质量问题，官方免费上门维修 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/049/460.htm) | 2026-12-30 |
+| 格力电器宣布冰箱提供十年免费包修 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1593264.htm) | 未校验 |
 | 比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/226.htm) | 2026-12-30 |
 | 漫威宣布推出全新《浩克》漫画 创刊号将于2027年5月1日免费发行 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/comic/1592930.htm) | 2026-12-30 |
+| 特斯拉推出Model Y限时购车优惠：4000元尾款立减、8000元车漆福利，首付最低3.99万元起 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1593308.htm) | 未校验 |
 | 腾讯网盘内测名额开始发放，免费用户提供 5GB 存储空间 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/181.htm) | 2026-12-30 |
 | 苹果日本新年促销推出达摩造型AirTag保护套盲盒 同时加码赠送11.5万枚限定AirTag | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1592834.htm) | 2026-12-30 |
-| 通用汽车新专利可预判车辆被盗抢风险，还能免费直送窃贼到警局 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/049/454.htm) | 未校验 |
+| 通用汽车新专利可预判车辆被盗抢风险，还能免费直送窃贼到警局 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/049/454.htm) | 2026-12-30 |
 | WorkBuddy 国际版 Kimi K3.2 Flash 限免 | 会员 | 零积分使用（官方口径 Three days. Zero cost.） | 2026-12-26 | ★ | 已过期 | [链接](https://x.com/WorkBuddy_AI/status/2135767755278410003) | 2026-12-30 |
 
-> 最近更新：2026-12-30　｜　共 76 条
+> 最近更新：2026-12-30　｜　共 81 条
 
 <!-- BENEFITS:END -->
 

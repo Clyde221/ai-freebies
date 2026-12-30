@@ -11,7 +11,7 @@
       "status": "可领",
       "note": "需提交开源项目作品；项目预算用完即止，日期可能调整",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "workbuddy-intl-hy41-flash-free",
@@ -24,7 +24,7 @@
       "status": "可领",
       "note": "仅国际版账号/客户端，客户端内使用，不发放 API Key",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "claude-smb-workshop-denver",
@@ -37,7 +37,7 @@
       "status": "可领",
       "note": "线下活动，面向 5–500 人企业主/高管，需申请审核，席位有限",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "adc-capcut-ai-credits",
@@ -50,7 +50,7 @@
       "status": "可领",
       "note": "须用 CapCut AI 制作参赛作品，credits 数量官方未公布",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "aliyun-student-300-cny-credit",
@@ -65,7 +65,7 @@
       "status": "可领",
       "note": "限中国高校在读学生并完成学生认证；部分商品不可抵扣",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "chatgpt-for-teachers",
@@ -78,7 +78,7 @@
       "status": "可领",
       "note": "仅美国 K-12 教师与职员，SheerID 验证",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "claude-for-teachers",
@@ -91,7 +91,7 @@
       "status": "可领",
       "note": "仅美国 K-12 教师/学校/学区，需教育工作者身份验证",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "agenta-signup-credits",
@@ -104,7 +104,7 @@
       "status": "可领",
       "note": "限 Agenta 产品内使用；有效期官方未公布",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "agnes-free-models",
@@ -117,7 +117,7 @@
       "status": "可领",
       "note": "Pro 与普通 Video 2.5 收费；名单以定价页为准",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "cloudflare-workers-ai-free",
@@ -130,7 +130,7 @@
       "status": "可领",
       "note": "需 Cloudflare 账号；免费额度无需绑卡",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "cloudflare-workers-free-plan",
@@ -143,7 +143,7 @@
       "status": "可领",
       "note": "适合跑轻量 API 与定时任务",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "github-models-free-tier",
@@ -156,7 +156,7 @@
       "status": "可领",
       "note": "需 GitHub 账号；免费额度有每分钟与每天请求上限",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "google-ai-pro-student-free",
@@ -169,7 +169,7 @@
       "status": "可领",
       "note": "仅美国高等教育在读，SheerID 验证；到期自动转付费；中国大陆不在支持名单",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "google-ai-studio-free-tier",
@@ -182,7 +182,7 @@
       "status": "可领",
       "note": "需 Google 账号；部分地区需要网络条件",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "google-colab-free-gpu",
@@ -195,7 +195,7 @@
       "status": "可领",
       "note": "长时间空闲会被断开，额度非固定",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "moss-mova-11-free-credits",
@@ -208,7 +208,7 @@
       "status": "可领",
       "note": "需 MOSS 账号与 API Key；并发上限 3 任务/用户；截止官方未公布",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "openai-codex-student-credits",
@@ -221,7 +221,7 @@
       "status": "可领",
       "note": "美国/加拿大学位授予大学在读并居住当地，SheerID 验证，每人一次",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "opencode-free-models",
@@ -234,7 +234,7 @@
       "status": "可领",
       "note": "仅 OpenCode 产品内可用，非开放 API；名单动态变化",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "openrouter-inworld-free-models",
@@ -247,7 +247,7 @@
       "status": "可领",
       "note": "需 OpenRouter 账号；须选带 (free) 的模型 ID；截止官方未公布",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "phanthywork-free-plan",
@@ -260,7 +260,7 @@
       "status": "可领",
       "note": "限桌面端，需大陆手机号并通过设备资格核验",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "qoder-cn-new-user-trial",
@@ -273,7 +273,7 @@
       "status": "可领",
       "note": "限 Qoder CN 产品内；Credits 为试用期总额，非每月发放",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "somark-oxr-free-parser",
@@ -286,7 +286,7 @@
       "status": "可领",
       "note": "无稳定性保证；期限以承载为准",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "zcode-new-user-trial",
@@ -299,7 +299,7 @@
       "status": "可领",
       "note": "限 ZCode 客户端，期满失效",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "zed-pro-trial",
@@ -312,7 +312,7 @@
       "status": "可领",
       "note": "免绑卡；限 Zed 产品内及指定模型",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "qiniu-nemotron-3-ultra-free",
@@ -325,7 +325,7 @@
       "status": "可领",
       "note": "需七牛账号与 Key；实名要求与配额官方未核实",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "unisound-u2-decision-free",
@@ -338,7 +338,7 @@
       "status": "可领",
       "note": "限云知声平台；实名是否为硬性前置官方未明示",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "ucloud-astraflow-new-user-credit",
@@ -351,7 +351,7 @@
       "status": "可领",
       "note": "需实名；限星图模型调用抵扣；名额有限",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "qwenwork-desktop-activation",
@@ -364,7 +364,7 @@
       "status": "可领",
       "note": "限个人账号桌面端，已激活过不可参与",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "bilibili-index-translate",
@@ -377,7 +377,7 @@
       "status": "可领",
       "note": "额度/限速/期限官方未公布，不建议用于生产",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "sensetime-xiaohuanxiong-points",
@@ -390,7 +390,7 @@
       "status": "可领",
       "note": "非无条件新人礼，需满足邀请与双端登录；积分 1 年有效",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-25T17:27:38+08:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "mimo-tts-free",
@@ -403,7 +403,7 @@
       "status": "可领",
       "note": "需 MiMo 平台账号与 API Key；ASR 不免费",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "dots3-note-preview-free",
@@ -416,7 +416,7 @@
       "status": "可领",
       "note": "需开放平台 API Key；恢复收费会提前告知",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "zhipu-glm-coding-trial-card",
@@ -429,7 +429,7 @@
       "status": "可领",
       "note": "限指定编程工具，非通用 API，每人一次",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "siliconflow-free-models",
@@ -444,7 +444,7 @@
       "status": "可领",
       "note": "官方价格页只写明「新用户通常还享有注册赠送额度」，未公开固定金额；免费模型清单与限速会调整，以价格页为准；领取入口为邀请注册链接，会记录邀请关系",
       "added_at": "2026-12-27",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "aliyun-meoo-new-user-points",
@@ -459,7 +459,7 @@
       "status": "可领",
       "note": "限秒悟产品内使用；有效期与截止官方未公布",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "tencent-free-trial-hall",
@@ -472,7 +472,7 @@
       "status": "可领",
       "note": "需注册并完成个人或企业实名认证，仅限产品新用户；部分商品每日限量，试用后续费有首单特惠；各产品试用时长与额度见试用卡片",
       "added_at": "2026-12-27",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "tencent-new-user-promo-zone",
@@ -487,7 +487,7 @@
       "status": "可领",
       "note": "付费特惠类：需新用户实名认证后付费下单，代金券包与折扣门槛以页面活动规则为准；专区商品不支持退款",
       "added_at": "2026-12-27",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "iflytek-astudio-new-user-points",
@@ -500,7 +500,7 @@
       "status": "可领",
       "note": "限 AStudio 客户端，每人一次",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "aliyun-free-trial-center",
@@ -515,7 +515,7 @@
       "status": "可领",
       "note": "仅限产品新用户：需完成个人实名或企业认证，且该产品无试用/购买记录；必须从试用中心页面开通才计入权益，每账号每产品仅一次",
       "added_at": "2026-12-27",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "modelbest-minicpm-free",
@@ -528,7 +528,7 @@
       "status": "可领",
       "note": "需平台账号与 API Key；调价提前一周公告",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "shunde-compute-voucher",
@@ -541,7 +541,7 @@
       "status": "可领",
       "note": "官方门户申请并审核；总量 3 万亿先领先得",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "scnet-new-user-10m-tokens",
@@ -554,7 +554,7 @@
       "status": "即将过期",
       "note": "限新用户注册；0.1 元包另计",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "scaledown-december-free-models",
@@ -567,7 +567,7 @@
       "status": "即将过期",
       "note": "官网未明确是否限量，以文档说明为准；免绑卡",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "qiniu-conatus-100m-daily",
@@ -580,7 +580,7 @@
       "status": "即将过期",
       "note": "需实名认证，额度按日发放，当日不用不累计",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "huawei-codearts-new-user-points",
@@ -593,7 +593,7 @@
       "status": "即将过期",
       "note": "仅限码道产品内使用",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "wechat-miniapp-ai-inspire-2",
@@ -606,7 +606,7 @@
       "status": "即将过期",
       "note": "需小程序/小游戏账号，一账号限一次；额度限小程序内调用，不是通用 API Key",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "tencent-tokenhub-new-user-pack",
@@ -619,7 +619,7 @@
       "status": "即将过期",
       "note": "需腾讯云实名；每个模型限领一次",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "tencent-hunyuan-3d-new-user-points",
@@ -632,7 +632,7 @@
       "status": "即将过期",
       "note": "限 TokenHub 内 Hy3D 模型，每主账号每模型一次",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "epic-24",
@@ -645,7 +645,7 @@
       "status": "待验证",
       "note": "自动抓取自 IT之家，需人工确认是否为真实可领福利",
       "added_at": "2026-12-29",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "epic-3",
@@ -658,7 +658,7 @@
       "status": "待验证",
       "note": "自动抓取自 IT之家，需人工确认是否为真实可领福利",
       "added_at": "2026-12-27",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "epic-two-skateboards-driving-simulator",
@@ -671,7 +671,7 @@
       "status": "待验证",
       "note": "自动抓取自 IT之家，需人工确认是否为真实可领福利",
       "added_at": "2026-12-29",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "epic-198",
@@ -684,7 +684,7 @@
       "status": "待验证",
       "note": "自动抓取自 IT之家，需人工确认是否为真实可领福利",
       "added_at": "2026-12-29",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "epic-9-together-after-dark",
@@ -697,7 +697,7 @@
       "status": "待验证",
       "note": "自动抓取自 IT之家，需人工确认是否为真实可领福利",
       "added_at": "2026-12-29",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "epic-98-unbeatable",
@@ -710,7 +710,7 @@
       "status": "待验证",
       "note": "自动抓取自 IT之家，需人工确认是否为真实可领福利",
       "added_at": "2026-12-26",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "google-gcp-10",
@@ -723,7 +723,7 @@
       "status": "待验证",
       "note": "自动抓取自 cnBeta，需人工确认是否为真实可领福利",
       "added_at": "2026-12-28",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "improving-gpt-5-6-sol-in-chatgpt-and-expanding-acc",
@@ -736,7 +736,7 @@
       "status": "待验证",
       "note": "自动抓取自 OpenAI News，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "introducing-together-storage-accelerator-fast-free",
@@ -749,7 +749,20 @@
       "status": "待验证",
       "note": "自动抓取自 Together AI Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
+    },
+    {
+      "id": "jimureport-2-6-0",
+      "name": "JimuReport 积木报表 2.6.0：四项功能免费开放，复杂报表从取数到打印更顺手",
+      "category": "其他",
+      "source_url": "https://www.oschina.net/news/504647",
+      "value": "待核实",
+      "deadline": null,
+      "difficulty": 2,
+      "status": "待验证",
+      "note": "自动抓取自 开源中国，需人工确认是否为真实可领福利",
+      "added_at": "2026-12-30",
+      "last_verified_at": null
     },
     {
       "id": "muse-ember-1-1-now-available-on-ai-gateway-for-fre",
@@ -762,7 +775,7 @@
       "status": "待验证",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "openai",
@@ -775,7 +788,7 @@
       "status": "待验证",
       "note": "自动抓取自 IT之家，需人工确认是否为真实可领福利",
       "added_at": "2026-12-28",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "openai-2",
@@ -788,7 +801,7 @@
       "status": "待验证",
       "note": "自动抓取自 cnBeta，需人工确认是否为真实可领福利",
       "added_at": "2026-12-29",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "quiverai-arrow-2-5-and-arrow-2-5-telos-now-availab",
@@ -801,7 +814,7 @@
       "status": "待验证",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "roboscience-dodopod",
@@ -814,7 +827,7 @@
       "status": "待验证",
       "note": "自动抓取自 量子位，需人工确认是否为真实可领福利",
       "added_at": "2026-12-29",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "steam",
@@ -827,7 +840,7 @@
       "status": "待验证",
       "note": "自动抓取自 IT之家，需人工确认是否为真实可领福利",
       "added_at": "2026-12-29",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "tinsel-alpha-is-now-available-in-stealth-for-free-",
@@ -840,7 +853,7 @@
       "status": "待验证",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "x",
@@ -853,7 +866,7 @@
       "status": "待验证",
       "note": "自动抓取自 cnBeta，需人工确认是否为真实可领福利",
       "added_at": "2026-12-27",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "iphone-17-pro-7159-airpods-5",
@@ -866,7 +879,7 @@
       "status": "待验证",
       "note": "自动抓取自 IT之家，需人工确认是否为真实可领福利",
       "added_at": "2026-12-27",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "raven-1-now-available-on-ai-gateway-for-free",
@@ -879,7 +892,20 @@
       "status": "待验证",
       "note": "自动抓取自 Vercel Blog，需人工确认是否为真实可领福利",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
+    },
+    {
+      "id": "2026",
+      "name": "京东上线 2026 年国补倒计时“这次真没了”，部分地区已无手机补贴领取入口",
+      "category": "其他",
+      "source_url": "https://www.ithome.com/1/049/951.htm",
+      "value": "待核实",
+      "deadline": null,
+      "difficulty": 2,
+      "status": "待验证",
+      "note": "自动抓取自 IT之家，需人工确认是否为真实可领福利",
+      "added_at": "2026-12-30",
+      "last_verified_at": null
     },
     {
       "id": "winpopbit-windows-11-23",
@@ -892,7 +918,20 @@
       "status": "待验证",
       "note": "自动抓取自 cnBeta，需人工确认是否为真实可领福利",
       "added_at": "2026-12-29",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
+    },
+    {
+      "id": "os-4-beta-1-4-18-redmi-k100",
+      "name": "小米澎湃 OS 4 Beta 第二期明年 1 月 4 日结束内测招募，涵盖小米 18 系列、REDMI K100 等机型",
+      "category": "其他",
+      "source_url": "https://www.ithome.com/1/049/970.htm",
+      "value": "待核实",
+      "deadline": null,
+      "difficulty": 2,
+      "status": "待验证",
+      "note": "自动抓取自 IT之家，需人工确认是否为真实可领福利",
+      "added_at": "2026-12-30",
+      "last_verified_at": null
     },
     {
       "id": "rabbit-r1-ai",
@@ -905,7 +944,7 @@
       "status": "待验证",
       "note": "自动抓取自 IT之家，需人工确认是否为真实可领福利",
       "added_at": "2026-12-28",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "item",
@@ -917,6 +956,19 @@
       "difficulty": 2,
       "status": "待验证",
       "note": "自动抓取自 IT之家，需人工确认是否为真实可领福利",
+      "added_at": "2026-12-30",
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
+    },
+    {
+      "id": "item-3",
+      "name": "格力电器宣布冰箱提供十年免费包修",
+      "category": "其他",
+      "source_url": "https://www.cnbeta.com.tw/articles/tech/1593264.htm",
+      "value": "待核实",
+      "deadline": null,
+      "difficulty": 2,
+      "status": "待验证",
+      "note": "自动抓取自 cnBeta，需人工确认是否为真实可领福利",
       "added_at": "2026-12-30",
       "last_verified_at": null
     },
@@ -931,7 +983,7 @@
       "status": "待验证",
       "note": "自动抓取自 IT之家，需人工确认是否为真实可领福利",
       "added_at": "2026-12-27",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "2027-5-1",
@@ -944,7 +996,20 @@
       "status": "待验证",
       "note": "自动抓取自 cnBeta，需人工确认是否为真实可领福利",
       "added_at": "2026-12-28",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
+    },
+    {
+      "id": "model-y-4000-8000-3-99",
+      "name": "特斯拉推出Model Y限时购车优惠：4000元尾款立减、8000元车漆福利，首付最低3.99万元起",
+      "category": "其他",
+      "source_url": "https://www.cnbeta.com.tw/articles/tech/1593308.htm",
+      "value": "待核实",
+      "deadline": null,
+      "difficulty": 2,
+      "status": "待验证",
+      "note": "自动抓取自 cnBeta，需人工确认是否为真实可领福利",
+      "added_at": "2026-12-30",
+      "last_verified_at": null
     },
     {
       "id": "5gb",
@@ -957,7 +1022,7 @@
       "status": "待验证",
       "note": "自动抓取自 IT之家，需人工确认是否为真实可领福利",
       "added_at": "2026-12-27",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "airtag-11-5-airtag",
@@ -970,7 +1035,7 @@
       "status": "待验证",
       "note": "自动抓取自 cnBeta，需人工确认是否为真实可领福利",
       "added_at": "2026-12-28",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "item-2",
@@ -983,7 +1048,7 @@
       "status": "待验证",
       "note": "自动抓取自 IT之家，需人工确认是否为真实可领福利",
       "added_at": "2026-12-30",
-      "last_verified_at": null
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     },
     {
       "id": "workbuddy-intl-kimi-k32-flash",
@@ -996,7 +1061,7 @@
       "status": "已过期",
       "note": "仅国际版账号/客户端；国内版不参加",
       "added_at": "2026-12-25",
-      "last_verified_at": "2026-12-30T04:29:26+00:00"
+      "last_verified_at": "2026-12-30T13:29:44+00:00"
     }
   ]
 }

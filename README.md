@@ -69,7 +69,8 @@
 | Epic 喜加一：原价 9 元恐怖游戏《Together After Dark》再度免费领 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/049/418.htm) | 2026-12-31 |
 | Epic 喜加一：原价 98 元《UNBEATABLE》游戏免费领取 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/047/992.htm) | 2026-12-31 |
 | Epic 喜加一：类魂冒险游戏《蟹蟹寻宝奇遇》免费领，限时 24 小时 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/050/062.htm) | 2026-12-31 |
-| GTX 1650 借免费工具“满血复活”：被屏蔽的光追与张量核心重新启用 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1593462.htm) | 未校验 |
+| Epic 新年献礼：原价 102 元《收获日 3》一周内免费领，圣诞 15 连送正式收官 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/050/669.htm) | 未校验 |
+| GTX 1650 借免费工具“满血复活”：被屏蔽的光追与张量核心重新启用 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1593462.htm) | 2026-12-31 |
 | Google反重力现已支持将应用部署到GCP 符合条件的用户可免费上线10个应用 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1592826.htm) | 2026-12-31 |
 | Improving GPT‑5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users | Token | 待核实 | 长期 | ★★ | 待验证 | [链接](https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt) | 2026-12-31 |
 | Introducing Together Storage Accelerator: fast, free data caching for your GPU cluster | Token | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.together.ai/blog/introducing-together-storage-accelerator) | 2026-12-31 |
@@ -88,7 +89,7 @@
 | 免费工具WinPOPBit让Windows 11在23年前的老处理器上运行 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1592986.htm) | 2026-12-31 |
 | 奇瑞 2027 款第五代瑞虎 8 上市：鲲鹏动力 1.6T，限时 9.29 万元起 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/050/215.htm) | 2026-12-31 |
 | 小米澎湃 OS 4 Beta 第二期明年 1 月 4 日结束内测招募，涵盖小米 18 系列、REDMI K100 等机型 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/049/970.htm) | 2026-12-31 |
-| 小米澎程 2027 年 1-2 月限时权益公布：珍珠白车漆、砂陶米 / 摩卡棕双色内饰等免费送 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/050/636.htm) | 未校验 |
+| 小米澎程 2027 年 1-2 月限时权益公布：珍珠白车漆、砂陶米 / 摩卡棕双色内饰等免费送 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/050/636.htm) | 2026-12-31 |
 | 曾承诺“买断无订阅”：Rabbit R1 取消所有免费 AI 功能，年费超硬件原价 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/048/713.htm) | 2026-12-31 |
 | 格力推出家用冰箱十年免费包修服务：若发生非人为质量问题，官方免费上门维修 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/049/460.htm) | 2026-12-31 |
 | 格力电器宣布冰箱提供十年免费包修 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1593264.htm) | 2026-12-31 |
@@ -99,10 +100,10 @@
 | 至高 1000 元，华为 Mate 90 手机全系限时优惠 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/050/084.htm) | 2026-12-31 |
 | 苹果日本新年促销推出达摩造型AirTag保护套盲盒 同时加码赠送11.5万枚限定AirTag | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.cnbeta.com.tw/articles/tech/1592834.htm) | 2026-12-31 |
 | 通用汽车新专利可预判车辆被盗抢风险，还能免费直送窃贼到警局 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/049/454.htm) | 2026-12-31 |
-| 领取我的「IT之家 2026 年度报告」 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/050/588.htm) | 未校验 |
+| 领取我的「IT之家 2026 年度报告」 | 其他 | 待核实 | 长期 | ★★ | 待验证 | [链接](https://www.ithome.com/1/050/588.htm) | 2026-12-31 |
 | WorkBuddy 国际版 Kimi K3.2 Flash 限免 | 会员 | 零积分使用（官方口径 Three days. Zero cost.） | 2026-12-26 | ★ | 已过期 | [链接](https://x.com/WorkBuddy_AI/status/2135767755278410003) | 2026-12-31 |
 
-> 最近更新：2026-12-31　｜　共 87 条
+> 最近更新：2026-12-31　｜　共 88 条
 
 <!-- BENEFITS:END -->
 
